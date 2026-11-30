@@ -1,0 +1,234 @@
+
+================ GBP_USD (n=1574 days, 2020-10-01 .. 2026-10-28, pre==0 excluded: 30m:1/60m:0/120m:0) ================
+  -- pre30 -> post30 --
+    pre下落: n=  825  継続   360 (43.6%)  反転   393 (47.6%)  横    72 ( 8.7%)  post平均  +0.83pip  aligned平均  -0.83pip  |post|平均  8.50pip
+    pre上昇: n=  748  継続   341 (45.6%)  反転   351 (46.9%)  横    56 ( 7.5%)  post平均  +0.21pip  aligned平均  +0.21pip  |post|平均  9.24pip
+  -- pre30 -> post60 --
+    pre下落: n=  825  継続   357 (43.3%)  反転   418 (50.7%)  横    50 ( 6.1%)  post平均  +1.05pip  aligned平均  -1.05pip  |post|平均 11.31pip
+    pre上昇: n=  748  継続   339 (45.3%)  反転   369 (49.3%)  横    40 ( 5.3%)  post平均  +0.60pip  aligned平均  +0.60pip  |post|平均 12.31pip
+  -- pre30 -> post120 --
+    pre下落: n=  825  継続   378 (45.8%)  反転   399 (48.4%)  横    48 ( 5.8%)  post平均  +0.59pip  aligned平均  -0.59pip  |post|平均 14.95pip
+    pre上昇: n=  748  継続   351 (46.9%)  反転   360 (48.1%)  横    37 ( 4.9%)  post平均  +0.16pip  aligned平均  +0.16pip  |post|平均 15.61pip
+  -- pre60 -> post30 --
+    pre下落: n=  816  継続   343 (42.0%)  反転   396 (48.5%)  横    77 ( 9.4%)  post平均  +1.07pip  aligned平均  -1.07pip  |post|平均  8.67pip
+    pre上昇: n=  758  継続   339 (44.7%)  反転   368 (48.5%)  横    51 ( 6.7%)  post平均  -0.01pip  aligned平均  -0.01pip  |post|平均  9.08pip
+  -- pre60 -> post60 --
+    pre下落: n=  816  継続   359 (44.0%)  反転   403 (49.4%)  横    54 ( 6.6%)  post平均  +1.08pip  aligned平均  -1.08pip  |post|平均 11.75pip
+    pre上昇: n=  758  継続   354 (46.7%)  反転   368 (48.5%)  横    36 ( 4.7%)  post平均  +0.57pip  aligned平均  +0.57pip  |post|平均 11.82pip
+  -- pre60 -> post120 --
+    pre下落: n=  816  継続   387 (47.4%)  反転   384 (47.1%)  横    45 ( 5.5%)  post平均  +0.21pip  aligned平均  -0.21pip  |post|平均 15.37pip
+    pre上昇: n=  758  継続   366 (48.3%)  反転   352 (46.4%)  横    40 ( 5.3%)  post平均  +0.56pip  aligned平均  +0.56pip  |post|平均 15.13pip
+  -- pre120 -> post30 --
+    pre下落: n=  792  継続   354 (44.7%)  反転   368 (46.5%)  横    70 ( 8.8%)  post平均  +0.62pip  aligned平均  -0.62pip  |post|平均  8.93pip
+    pre上昇: n=  782  継続   367 (46.9%)  反転   357 (45.7%)  横    58 ( 7.4%)  post平均  +0.48pip  aligned平均  +0.48pip  |post|平均  8.80pip
+  -- pre120 -> post60 --
+    pre下落: n=  792  継続   363 (45.8%)  反転   389 (49.1%)  横    40 ( 5.1%)  post平均  +0.76pip  aligned平均  -0.76pip  |post|平均 12.25pip
+    pre上昇: n=  782  継続   368 (47.1%)  反転   364 (46.5%)  横    50 ( 6.4%)  post平均  +0.90pip  aligned平均  +0.90pip  |post|平均 11.31pip
+  -- pre120 -> post120 --
+    pre下落: n=  792  継続   386 (48.7%)  反転   361 (45.6%)  横    45 ( 5.7%)  post平均  -0.27pip  aligned平均  +0.27pip  |post|平均 15.83pip
+    pre上昇: n=  782  継続   389 (49.7%)  反転   353 (45.1%)  横    40 ( 5.1%)  post平均  +1.04pip  aligned平均  +1.04pip  |post|平均 14.67pip
+
+================ EUR_USD (n=1770 days, 2020-01-01 .. 2026-10-28, pre==0 excluded: 30m:4/60m:3/120m:2) ================
+  -- pre30 -> post30 --
+    pre下落: n=  901  継続   355 (39.4%)  反転   461 (51.2%)  横    85 ( 9.4%)  post平均  +0.92pip  aligned平均  -0.92pip  |post|平均  6.78pip
+    pre上昇: n=  865  継続   379 (43.8%)  反転   407 (47.1%)  横    79 ( 9.1%)  post平均  -0.40pip  aligned平均  -0.40pip  |post|平均  7.36pip
+  -- pre30 -> post60 --
+    pre下落: n=  901  継続   396 (44.0%)  反転   424 (47.1%)  横    81 ( 9.0%)  post平均  +0.61pip  aligned平均  -0.61pip  |post|平均  8.45pip
+    pre上昇: n=  865  継続   363 (42.0%)  反転   436 (50.4%)  横    66 ( 7.6%)  post平均  -0.78pip  aligned平均  -0.78pip  |post|平均  9.49pip
+  -- pre30 -> post120 --
+    pre下落: n=  901  継続   408 (45.3%)  反転   423 (46.9%)  横    70 ( 7.8%)  post平均  +0.21pip  aligned平均  -0.21pip  |post|平均 11.15pip
+    pre上昇: n=  865  継続   370 (42.8%)  反転   434 (50.2%)  横    61 ( 7.1%)  post平均  -1.17pip  aligned平均  -1.17pip  |post|平均 12.39pip
+  -- pre60 -> post30 --
+    pre下落: n=  914  継続   386 (42.2%)  反転   442 (48.4%)  横    86 ( 9.4%)  post平均  +0.31pip  aligned平均  -0.31pip  |post|平均  6.78pip
+    pre上昇: n=  853  継続   398 (46.7%)  反転   376 (44.1%)  横    79 ( 9.3%)  post平均  +0.25pip  aligned平均  +0.25pip  |post|平均  7.35pip
+  -- pre60 -> post60 --
+    pre下落: n=  914  継続   413 (45.2%)  反転   423 (46.3%)  横    78 ( 8.5%)  post平均  +0.18pip  aligned平均  -0.18pip  |post|平均  8.66pip
+    pre上昇: n=  853  継続   364 (42.7%)  反転   420 (49.2%)  横    69 ( 8.1%)  post平均  -0.33pip  aligned平均  -0.33pip  |post|平均  9.29pip
+  -- pre60 -> post120 --
+    pre下落: n=  914  継続   429 (46.9%)  反転   420 (46.0%)  横    65 ( 7.1%)  post平均  -0.13pip  aligned平均  +0.13pip  |post|平均 11.33pip
+    pre上昇: n=  853  継続   373 (43.7%)  反転   413 (48.4%)  横    67 ( 7.9%)  post平均  -0.79pip  aligned平均  -0.79pip  |post|平均 12.16pip
+  -- pre120 -> post30 --
+    pre下落: n=  908  継続   376 (41.4%)  反転   450 (49.6%)  横    82 ( 9.0%)  post平均  +0.53pip  aligned平均  -0.53pip  |post|平均  7.04pip
+    pre上昇: n=  860  継続   390 (45.3%)  反転   387 (45.0%)  横    83 ( 9.7%)  post平均  -0.01pip  aligned平均  -0.01pip  |post|平均  7.08pip
+  -- pre120 -> post60 --
+    pre下落: n=  908  継続   416 (45.8%)  反転   413 (45.5%)  横    79 ( 8.7%)  post平均  -0.08pip  aligned平均  +0.08pip  |post|平均  8.82pip
+    pre上昇: n=  860  継続   375 (43.6%)  反転   417 (48.5%)  横    68 ( 7.9%)  post平均  -0.06pip  aligned平均  -0.06pip  |post|平均  9.10pip
+  -- pre120 -> post120 --
+    pre下落: n=  908  継続   429 (47.2%)  反転   411 (45.3%)  横    68 ( 7.5%)  post平均  -0.74pip  aligned平均  +0.74pip  |post|平均 11.72pip
+    pre上昇: n=  860  継続   383 (44.5%)  反転   413 (48.0%)  横    64 ( 7.4%)  post平均  -0.17pip  aligned平均  -0.17pip  |post|平均 11.77pip
+
+================ USD_JPY (n=1575 days, 2020-10-01 .. 2026-10-28, pre==0 excluded: 30m:3/60m:4/120m:3) ================
+  -- pre30 -> post30 --
+    pre下落: n=  743  継続   315 (42.4%)  反転   366 (49.3%)  横    62 ( 8.3%)  post平均  +0.06pip  aligned平均  -0.06pip  |post|平均  9.55pip
+    pre上昇: n=  829  継続   368 (44.4%)  反転   374 (45.1%)  横    87 (10.5%)  post平均  +0.01pip  aligned平均  +0.01pip  |post|平均  7.70pip
+  -- pre30 -> post60 --
+    pre下落: n=  743  継続   308 (41.5%)  反転   383 (51.5%)  横    52 ( 7.0%)  post平均  +0.78pip  aligned平均  -0.78pip  |post|平均 11.93pip
+    pre上昇: n=  829  継続   397 (47.9%)  反転   376 (45.4%)  横    56 ( 6.8%)  post平均  +0.71pip  aligned平均  +0.71pip  |post|平均 10.15pip
+  -- pre30 -> post120 --
+    pre下落: n=  743  継続   312 (42.0%)  反転   394 (53.0%)  横    37 ( 5.0%)  post平均  +0.56pip  aligned平均  -0.56pip  |post|平均 14.93pip
+    pre上昇: n=  829  継続   430 (51.9%)  反転   359 (43.3%)  横    40 ( 4.8%)  post平均  +1.72pip  aligned平均  +1.72pip  |post|平均 12.98pip
+  -- pre60 -> post30 --
+    pre下落: n=  748  継続   317 (42.4%)  反転   358 (47.9%)  横    73 ( 9.8%)  post平均  -0.03pip  aligned平均  +0.03pip  |post|平均  9.46pip
+    pre上昇: n=  823  継続   378 (45.9%)  反転   369 (44.8%)  横    76 ( 9.2%)  post平均  +0.19pip  aligned平均  +0.19pip  |post|平均  7.72pip
+  -- pre60 -> post60 --
+    pre下落: n=  748  継続   311 (41.6%)  反転   387 (51.7%)  横    50 ( 6.7%)  post平均  +0.69pip  aligned平均  -0.69pip  |post|平均 11.92pip
+    pre上昇: n=  823  継続   394 (47.9%)  反転   372 (45.2%)  横    57 ( 6.9%)  post平均  +0.84pip  aligned平均  +0.84pip  |post|平均 10.16pip
+  -- pre60 -> post120 --
+    pre下落: n=  748  継続   319 (42.6%)  反転   398 (53.2%)  横    31 ( 4.1%)  post平均  +0.62pip  aligned平均  -0.62pip  |post|平均 14.89pip
+    pre上昇: n=  823  継続   428 (52.0%)  反転   349 (42.4%)  横    46 ( 5.6%)  post平均  +1.77pip  aligned平均  +1.77pip  |post|平均 12.96pip
+  -- pre120 -> post30 --
+    pre下落: n=  762  継続   334 (43.8%)  反転   355 (46.6%)  横    73 ( 9.6%)  post平均  -0.28pip  aligned平均  +0.28pip  |post|平均  9.36pip
+    pre上昇: n=  810  継続   379 (46.8%)  反転   356 (44.0%)  横    75 ( 9.3%)  post平均  +0.33pip  aligned平均  +0.33pip  |post|平均  7.84pip
+  -- pre120 -> post60 --
+    pre下落: n=  762  継続   322 (42.3%)  反転   394 (51.7%)  横    46 ( 6.0%)  post平均  +0.33pip  aligned平均  -0.33pip  |post|平均 11.73pip
+    pre上昇: n=  810  継続   385 (47.5%)  反転   364 (44.9%)  横    61 ( 7.5%)  post平均  +1.13pip  aligned平均  +1.13pip  |post|平均 10.32pip
+  -- pre120 -> post120 --
+    pre下落: n=  762  継続   337 (44.2%)  反転   393 (51.6%)  横    32 ( 4.2%)  post平均  +0.06pip  aligned平均  -0.06pip  |post|平均 14.66pip
+    pre上昇: n=  810  継続   430 (53.1%)  反転   335 (41.4%)  横    45 ( 5.6%)  post平均  +2.18pip  aligned平均  +2.18pip  |post|平均 13.16pip
+
+================ EUR_GBP (n=1573 days, 2020-10-01 .. 2026-10-28, pre==0 excluded: 30m:8/60m:3/120m:2) ================
+  -- pre30 -> post30 --
+    pre下落: n=  774  継続   299 (38.6%)  反転   324 (41.9%)  横   151 (19.5%)  post平均  +0.19pip  aligned平均  -0.19pip  |post|平均  3.88pip
+    pre上昇: n=  791  継続   283 (35.8%)  反転   375 (47.4%)  横   133 (16.8%)  post平均  -0.60pip  aligned平均  -0.60pip  |post|平均  4.07pip
+  -- pre30 -> post60 --
+    pre下落: n=  774  継続   352 (45.5%)  反転   312 (40.3%)  横   110 (14.2%)  post平均  -0.25pip  aligned平均  +0.25pip  |post|平均  4.99pip
+    pre上昇: n=  791  継続   285 (36.0%)  反転   401 (50.7%)  横   105 (13.3%)  post平均  -1.06pip  aligned平均  -1.06pip  |post|平均  5.37pip
+  -- pre30 -> post120 --
+    pre下落: n=  774  継続   360 (46.5%)  反転   318 (41.1%)  横    96 (12.4%)  post平均  -0.16pip  aligned平均  +0.16pip  |post|平均  6.45pip
+    pre上昇: n=  791  継続   309 (39.1%)  反転   396 (50.1%)  横    86 (10.9%)  post平均  -1.08pip  aligned平均  -1.08pip  |post|平均  6.87pip
+  -- pre60 -> post30 --
+    pre下落: n=  792  継続   325 (41.0%)  反転   316 (39.9%)  横   151 (19.1%)  post平均  +0.01pip  aligned平均  -0.01pip  |post|平均  3.78pip
+    pre上昇: n=  778  継続   290 (37.3%)  反転   352 (45.2%)  横   136 (17.5%)  post平均  -0.45pip  aligned平均  -0.45pip  |post|平均  4.17pip
+  -- pre60 -> post60 --
+    pre下落: n=  792  継続   375 (47.3%)  反転   309 (39.0%)  横   108 (13.6%)  post平均  -0.39pip  aligned平均  +0.39pip  |post|平均  5.04pip
+    pre上昇: n=  778  継続   288 (37.0%)  反転   383 (49.2%)  横   107 (13.8%)  post平均  -0.95pip  aligned平均  -0.95pip  |post|平均  5.33pip
+  -- pre60 -> post120 --
+    pre下落: n=  792  継続   367 (46.3%)  反転   321 (40.5%)  横   104 (13.1%)  post平均  -0.30pip  aligned平均  +0.30pip  |post|平均  6.39pip
+    pre上昇: n=  778  継続   308 (39.6%)  反転   390 (50.1%)  横    80 (10.3%)  post平均  -0.94pip  aligned平均  -0.94pip  |post|平均  6.93pip
+  -- pre120 -> post30 --
+    pre下落: n=  797  継続   322 (40.4%)  反転   322 (40.4%)  横   153 (19.2%)  post平均  +0.22pip  aligned平均  -0.22pip  |post|平均  3.81pip
+    pre上昇: n=  774  継続   286 (37.0%)  反転   354 (45.7%)  横   134 (17.3%)  post平均  -0.65pip  aligned平均  -0.65pip  |post|平均  4.13pip
+  -- pre120 -> post60 --
+    pre下落: n=  797  継続   369 (46.3%)  反転   311 (39.0%)  横   117 (14.7%)  post平均  -0.33pip  aligned平均  +0.33pip  |post|平均  5.05pip
+    pre上昇: n=  774  継続   288 (37.2%)  反転   388 (50.1%)  横    98 (12.7%)  post平均  -0.99pip  aligned平均  -0.99pip  |post|平均  5.30pip
+  -- pre120 -> post120 --
+    pre下落: n=  797  継続   373 (46.8%)  反転   317 (39.8%)  横   107 (13.4%)  post平均  -0.24pip  aligned平均  +0.24pip  |post|平均  6.38pip
+    pre上昇: n=  774  継続   312 (40.3%)  反転   385 (49.7%)  横    77 ( 9.9%)  post平均  -1.01pip  aligned平均  -1.01pip  |post|平均  6.95pip
+
+================ GBP_JPY (n=1575 days, 2020-10-01 .. 2026-10-28, pre==0 excluded: 30m:0/60m:1/120m:3) ================
+  -- pre30 -> post30 --
+    pre下落: n=  772  継続   321 (41.6%)  反転   411 (53.2%)  横    40 ( 5.2%)  post平均  +1.75pip  aligned平均  -1.75pip  |post|平均 13.12pip
+    pre上昇: n=  803  継続   365 (45.5%)  反転   375 (46.7%)  横    63 ( 7.8%)  post平均  -0.14pip  aligned平均  -0.14pip  |post|平均 11.19pip
+  -- pre30 -> post60 --
+    pre下落: n=  772  継続   293 (38.0%)  反転   447 (57.9%)  横    32 ( 4.1%)  post平均  +3.32pip  aligned平均  -3.32pip  |post|平均 17.65pip
+    pre上昇: n=  803  継続   385 (47.9%)  反転   377 (46.9%)  横    41 ( 5.1%)  post平均  +0.79pip  aligned平均  +0.79pip  |post|平均 14.52pip
+  -- pre30 -> post120 --
+    pre下落: n=  772  継続   308 (39.9%)  反転   422 (54.7%)  横    42 ( 5.4%)  post平均  +3.09pip  aligned平均  -3.09pip  |post|平均 21.96pip
+    pre上昇: n=  803  継続   412 (51.3%)  反転   352 (43.8%)  横    39 ( 4.9%)  post平均  +0.89pip  aligned平均  +0.89pip  |post|平均 18.85pip
+  -- pre60 -> post30 --
+    pre下落: n=  756  継続   319 (42.2%)  反転   391 (51.7%)  横    46 ( 6.1%)  post平均  +1.50pip  aligned平均  -1.50pip  |post|平均 13.50pip
+    pre上昇: n=  818  継続   384 (46.9%)  反転   377 (46.1%)  横    57 ( 7.0%)  post平均  +0.13pip  aligned平均  +0.13pip  |post|平均 10.89pip
+  -- pre60 -> post60 --
+    pre下落: n=  756  継続   307 (40.6%)  反転   418 (55.3%)  横    31 ( 4.1%)  post平均  +2.94pip  aligned平均  -2.94pip  |post|平均 17.47pip
+    pre上昇: n=  818  継続   414 (50.6%)  反転   362 (44.3%)  横    42 ( 5.1%)  post平均  +1.25pip  aligned平均  +1.25pip  |post|平均 14.70pip
+  -- pre60 -> post120 --
+    pre下落: n=  756  継続   319 (42.2%)  反転   393 (52.0%)  横    44 ( 5.8%)  post平均  +2.41pip  aligned平均  -2.41pip  |post|平均 21.81pip
+    pre上昇: n=  818  継続   441 (53.9%)  反転   340 (41.6%)  横    37 ( 4.5%)  post平均  +1.62pip  aligned平均  +1.62pip  |post|平均 19.01pip
+  -- pre120 -> post30 --
+    pre下落: n=  763  継続   323 (42.3%)  反転   395 (51.8%)  横    45 ( 5.9%)  post平均  +1.38pip  aligned平均  -1.38pip  |post|平均 13.38pip
+    pre上昇: n=  809  継続   379 (46.8%)  反転   372 (46.0%)  横    58 ( 7.2%)  post平均  +0.21pip  aligned平均  +0.21pip  |post|平均 10.99pip
+  -- pre120 -> post60 --
+    pre下落: n=  763  継続   305 (40.0%)  反転   423 (55.4%)  横    35 ( 4.6%)  post平均  +2.61pip  aligned平均  -2.61pip  |post|平均 17.29pip
+    pre上昇: n=  809  継続   407 (50.3%)  反転   365 (45.1%)  横    37 ( 4.6%)  post平均  +1.44pip  aligned平均  +1.44pip  |post|平均 14.90pip
+  -- pre120 -> post120 --
+    pre下落: n=  763  継続   323 (42.3%)  反転   400 (52.4%)  横    40 ( 5.2%)  post平均  +2.10pip  aligned平均  -2.10pip  |post|平均 21.15pip
+    pre上昇: n=  809  継続   433 (53.5%)  反転   335 (41.4%)  横    41 ( 5.1%)  post平均  +1.87pip  aligned平均  +1.87pip  |post|平均 19.67pip
+
+================ AUD_USD (n=1565 days, 2020-10-01 .. 2026-10-28, pre==0 excluded: 30m:4/60m:2/120m:3) ================
+  -- pre30 -> post30 --
+    pre下落: n=  756  継続   328 (43.4%)  反転   336 (44.4%)  横    92 (12.2%)  post平均  -0.05pip  aligned平均  +0.05pip  |post|平均  5.86pip
+    pre上昇: n=  805  継続   334 (41.5%)  反転   360 (44.7%)  横   111 (13.8%)  post平均  -0.42pip  aligned平均  -0.42pip  |post|平均  5.40pip
+  -- pre30 -> post60 --
+    pre下落: n=  756  継続   324 (42.9%)  反転   362 (47.9%)  横    70 ( 9.3%)  post平均  +0.03pip  aligned平均  -0.03pip  |post|平均  7.10pip
+    pre上昇: n=  805  継続   333 (41.4%)  反転   384 (47.7%)  横    88 (10.9%)  post平均  -0.56pip  aligned平均  -0.56pip  |post|平均  7.28pip
+  -- pre30 -> post120 --
+    pre下落: n=  756  継続   351 (46.4%)  反転   348 (46.0%)  横    57 ( 7.5%)  post平均  -0.19pip  aligned平均  +0.19pip  |post|平均  9.43pip
+    pre上昇: n=  805  継続   353 (43.9%)  反転   398 (49.4%)  横    54 ( 6.7%)  post平均  -0.55pip  aligned平均  -0.55pip  |post|平均  9.10pip
+  -- pre60 -> post30 --
+    pre下落: n=  774  継続   343 (44.3%)  反転   329 (42.5%)  横   102 (13.2%)  post平均  -0.28pip  aligned平均  +0.28pip  |post|平均  5.87pip
+    pre上昇: n=  789  継続   342 (43.3%)  反転   346 (43.9%)  横   101 (12.8%)  post平均  -0.22pip  aligned平均  -0.22pip  |post|平均  5.39pip
+  -- pre60 -> post60 --
+    pre下落: n=  774  継続   335 (43.3%)  反転   362 (46.8%)  横    77 ( 9.9%)  post平均  -0.33pip  aligned平均  +0.33pip  |post|平均  7.33pip
+    pre上昇: n=  789  継続   334 (42.3%)  反転   374 (47.4%)  横    81 (10.3%)  post平均  -0.26pip  aligned平均  -0.26pip  |post|平均  7.10pip
+  -- pre60 -> post120 --
+    pre下落: n=  774  継続   363 (46.9%)  反転   350 (45.2%)  横    61 ( 7.9%)  post平均  -0.52pip  aligned平均  +0.52pip  |post|平均  9.71pip
+    pre上昇: n=  789  継続   352 (44.6%)  反転   387 (49.0%)  横    50 ( 6.3%)  post平均  -0.27pip  aligned平均  -0.27pip  |post|平均  8.86pip
+  -- pre120 -> post30 --
+    pre下落: n=  766  継続   357 (46.6%)  反転   314 (41.0%)  横    95 (12.4%)  post平均  -0.54pip  aligned平均  +0.54pip  |post|平均  6.05pip
+    pre上昇: n=  796  継続   356 (44.7%)  反転   332 (41.7%)  横   108 (13.6%)  post平均  +0.03pip  aligned平均  +0.03pip  |post|平均  5.22pip
+  -- pre120 -> post60 --
+    pre下落: n=  766  継続   350 (45.7%)  反転   343 (44.8%)  横    73 ( 9.5%)  post平均  -0.65pip  aligned平均  +0.65pip  |post|平均  7.55pip
+    pre上昇: n=  796  継続   352 (44.2%)  反転   359 (45.1%)  横    85 (10.7%)  post平均  +0.02pip  aligned平均  +0.02pip  |post|平均  6.90pip
+  -- pre120 -> post120 --
+    pre下落: n=  766  継続   359 (46.9%)  反転   347 (45.3%)  横    60 ( 7.8%)  post平均  -0.71pip  aligned平均  +0.71pip  |post|平均  9.81pip
+    pre上昇: n=  796  継続   354 (44.5%)  反転   391 (49.1%)  横    51 ( 6.4%)  post平均  -0.12pip  aligned平均  -0.12pip  |post|平均  8.79pip
+
+================ USD_CHF (n=1557 days, 2020-10-01 .. 2026-10-28, pre==0 excluded: 30m:3/60m:2/120m:0) ================
+  -- pre30 -> post30 --
+    pre下落: n=  770  継続   328 (42.6%)  反転   360 (46.8%)  横    82 (10.6%)  post平均  +0.22pip  aligned平均  -0.22pip  |post|平均  6.29pip
+    pre上昇: n=  784  継続   314 (40.1%)  反転   389 (49.6%)  横    81 (10.3%)  post平均  -0.98pip  aligned平均  -0.98pip  |post|平均  5.73pip
+  -- pre30 -> post60 --
+    pre下落: n=  770  継続   316 (41.0%)  反転   384 (49.9%)  横    70 ( 9.1%)  post平均  +0.56pip  aligned平均  -0.56pip  |post|平均  7.93pip
+    pre上昇: n=  784  継続   339 (43.2%)  反転   371 (47.3%)  横    74 ( 9.4%)  post平均  -0.39pip  aligned平均  -0.39pip  |post|平均  7.01pip
+  -- pre30 -> post120 --
+    pre下落: n=  770  継続   324 (42.1%)  反転   383 (49.7%)  横    63 ( 8.2%)  post平均  +1.14pip  aligned平均  -1.14pip  |post|平均  9.58pip
+    pre上昇: n=  784  継続   375 (47.8%)  反転   359 (45.8%)  横    50 ( 6.4%)  post平均  +0.04pip  aligned平均  +0.04pip  |post|平均  9.45pip
+  -- pre60 -> post30 --
+    pre下落: n=  760  継続   330 (43.4%)  反転   351 (46.2%)  横    79 (10.4%)  post平均  -0.10pip  aligned平均  +0.10pip  |post|平均  6.10pip
+    pre上昇: n=  795  継続   324 (40.8%)  反転   387 (48.7%)  横    84 (10.6%)  post平均  -0.65pip  aligned平均  -0.65pip  |post|平均  5.92pip
+  -- pre60 -> post60 --
+    pre下落: n=  760  継続   323 (42.5%)  反転   367 (48.3%)  横    70 ( 9.2%)  post平均  +0.47pip  aligned平均  -0.47pip  |post|平均  8.01pip
+    pre上昇: n=  795  継続   356 (44.8%)  反転   365 (45.9%)  横    74 ( 9.3%)  post平均  -0.28pip  aligned平均  -0.28pip  |post|平均  6.95pip
+  -- pre60 -> post120 --
+    pre下落: n=  760  継続   326 (42.9%)  反転   368 (48.4%)  横    66 ( 8.7%)  post平均  +0.82pip  aligned平均  -0.82pip  |post|平均  9.77pip
+    pre上昇: n=  795  継続   391 (49.2%)  反転   357 (44.9%)  横    47 ( 5.9%)  post平均  +0.38pip  aligned平均  +0.38pip  |post|平均  9.28pip
+  -- pre120 -> post30 --
+    pre下落: n=  776  継続   321 (41.4%)  反転   369 (47.6%)  横    86 (11.1%)  post平均  +0.10pip  aligned平均  -0.10pip  |post|平均  6.00pip
+    pre上昇: n=  781  継続   306 (39.2%)  反転   398 (51.0%)  横    77 ( 9.9%)  post平均  -0.87pip  aligned平均  -0.87pip  |post|平均  6.01pip
+  -- pre120 -> post60 --
+    pre下落: n=  776  継続   329 (42.4%)  反転   381 (49.1%)  横    66 ( 8.5%)  post平均  +0.37pip  aligned平均  -0.37pip  |post|平均  7.95pip
+    pre上昇: n=  781  継続   343 (43.9%)  反転   360 (46.1%)  横    78 (10.0%)  post平均  -0.21pip  aligned平均  -0.21pip  |post|平均  6.99pip
+  -- pre120 -> post120 --
+    pre下落: n=  776  継続   328 (42.3%)  反転   382 (49.2%)  横    66 ( 8.5%)  post平均  +0.70pip  aligned平均  -0.70pip  |post|平均  9.69pip
+    pre上昇: n=  781  継続   377 (48.3%)  反転   357 (45.7%)  横    47 ( 6.0%)  post平均  +0.47pip  aligned平均  +0.47pip  |post|平均  9.35pip
+
+================ 全ペア pooled（pair-day 単位。同一カレンダー日が7ペア分重なる） ================
+  -- pre30 -> post30 --
+    pre下落: n= 5541  継続  2306 (41.6%)  反転  2651 (47.8%)  横   584 (10.5%)  post平均  +0.58pip  aligned平均  -0.58pip  |post|平均  7.69pip
+    pre上昇: n= 5625  継続  2384 (42.4%)  反転  2631 (46.8%)  横   610 (10.8%)  post平均  -0.33pip  aligned平均  -0.33pip  |post|平均  7.24pip
+  -- pre30 -> post60 --
+    pre下落: n= 5541  継続  2346 (42.3%)  反転  2730 (49.3%)  横   465 ( 8.4%)  post平均  +0.87pip  aligned平均  -0.87pip  |post|平均  9.88pip
+    pre上昇: n= 5625  継続  2441 (43.4%)  反転  2714 (48.2%)  横   470 ( 8.4%)  post平均  -0.11pip  aligned平均  -0.11pip  |post|平均  9.44pip
+  -- pre30 -> post120 --
+    pre下落: n= 5541  継続  2441 (44.1%)  反転  2687 (48.5%)  横   413 ( 7.5%)  post平均  +0.74pip  aligned平均  -0.74pip  |post|平均 12.62pip
+    pre上昇: n= 5625  継続  2600 (46.2%)  反転  2658 (47.3%)  横   367 ( 6.5%)  post平均  -0.00pip  aligned平均  -0.00pip  |post|平均 12.17pip
+  -- pre60 -> post30 --
+    pre下落: n= 5560  継続  2363 (42.5%)  反転  2583 (46.5%)  横   614 (11.0%)  post平均  +0.36pip  aligned平均  -0.36pip  |post|平均  7.68pip
+    pre上昇: n= 5614  継続  2455 (43.7%)  反転  2575 (45.9%)  横   584 (10.4%)  post平均  -0.10pip  aligned平均  -0.10pip  |post|平均  7.23pip
+  -- pre60 -> post60 --
+    pre下落: n= 5560  継続  2423 (43.6%)  反転  2669 (48.0%)  横   468 ( 8.4%)  post平均  +0.64pip  aligned平均  -0.64pip  |post|平均  9.96pip
+    pre上昇: n= 5614  継続  2504 (44.6%)  反転  2644 (47.1%)  横   466 ( 8.3%)  post平均  +0.12pip  aligned平均  +0.12pip  |post|平均  9.36pip
+  -- pre60 -> post120 --
+    pre下落: n= 5560  継続  2510 (45.1%)  反転  2634 (47.4%)  横   416 ( 7.5%)  post平均  +0.42pip  aligned平均  -0.42pip  |post|平均 12.69pip
+    pre上昇: n= 5614  継続  2659 (47.4%)  反転  2588 (46.1%)  横   367 ( 6.5%)  post平均  +0.34pip  aligned平均  +0.34pip  |post|平均 12.08pip
+  -- pre120 -> post30 --
+    pre下落: n= 5564  継続  2387 (42.9%)  反転  2573 (46.2%)  横   604 (10.9%)  post平均  +0.30pip  aligned平均  -0.30pip  |post|平均  7.75pip
+    pre上昇: n= 5612  継続  2463 (43.9%)  反転  2556 (45.5%)  横   593 (10.6%)  post平均  -0.06pip  aligned平均  -0.06pip  |post|平均  7.17pip
+  -- pre120 -> post60 --
+    pre下落: n= 5564  継続  2454 (44.1%)  反転  2654 (47.7%)  横   456 ( 8.2%)  post平均  +0.41pip  aligned平均  -0.41pip  |post|平均 10.03pip
+    pre上昇: n= 5612  継続  2518 (44.9%)  反転  2617 (46.6%)  横   477 ( 8.5%)  post平均  +0.32pip  aligned平均  +0.32pip  |post|平均  9.29pip
+  -- pre120 -> post120 --
+    pre下落: n= 5564  継続  2535 (45.6%)  反転  2611 (46.9%)  横   418 ( 7.5%)  post平均  +0.10pip  aligned平均  -0.10pip  |post|平均 12.69pip
+    pre上昇: n= 5612  継続  2678 (47.7%)  反転  2569 (45.8%)  横   365 ( 6.5%)  post平均  +0.61pip  aligned平均  +0.61pip  |post|平均 12.09pip
+
+DONE (mid only; swap/fees NOT included)
