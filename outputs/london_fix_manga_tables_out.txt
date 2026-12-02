@@ -1,0 +1,37 @@
+
+=== GBP_USD (window 2020-10-01..2026-10-28, big thr=15.0pip) ===
+  post30 mid                     n= 1575 mean=  +0.55 t=+1.82
+  post30 long exec exact         n= 1575 mean=  -1.19 t=-3.90
+  FADE30 big mid gross           n=  394 mean=  +1.68 t=+2.36
+
+=== EUR_USD (window 2020-01-01..2026-10-28, big thr=12.6pip) ===
+  post30 mid                     n= 1770 mean=  +0.27 t=+1.17
+  post30 long exec exact         n= 1770 mean=  -1.18 t=-5.13
+  FADE30 big mid gross           n=  443 mean=  +1.44 t=+2.52
+
+=== USD_JPY (window 2020-10-01..2026-10-28, big thr=14.0pip) ===
+  post30 mid                     n= 1576 mean=  +0.04 t=+0.13
+  post30 long exec exact         n= 1576 mean=  -1.48 t=-4.46
+  FADE30 big mid gross           n=  395 mean=  -1.57 t=-1.74
+
+=== EUR_GBP (window 2020-10-01..2026-10-28, big thr=7.2pip) ===
+  post30 mid                     n= 1575 mean=  -0.22 t=-1.59
+  post30 long exec exact         n= 1575 mean=  -1.62 t=-11.70
+  FADE30 big mid gross           n=  394 mean=  +1.30 t=+3.47
+
+=== GBP_JPY (window 2020-10-01..2026-10-28, big thr=19.6pip) ===
+  post30 mid                     n= 1575 mean=  +0.79 t=+1.83
+  post30 long exec exact         n= 1575 mean=  -2.05 t=-4.75
+  FADE30 big mid gross           n=  394 mean=  +0.29 t=+0.25
+
+=== AUD_USD (window 2020-10-01..2026-10-28, big thr=9.4pip) ===
+  post30 mid                     n= 1572 mean=  -0.25 t=-1.30
+  post30 long exec exact         n= 1572 mean=  -1.54 t=-8.00
+  FADE30 big mid gross           n=  394 mean=  +0.10 t=+0.22
+
+=== USD_CHF (window 2020-10-01..2026-10-28, big thr=10.5pip) ===
+  post30 mid                     n= 1570 mean=  -0.38 t=-1.82
+  post30 long exec exact         n= 1570 mean=  -1.87 t=-8.89
+  FADE30 big mid gross           n=  393 mean=  +1.14 t=+2.25
+
+TABLES DONE
