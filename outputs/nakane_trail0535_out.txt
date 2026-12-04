@@ -1,0 +1,821 @@
+Entry days (Tue-Fri): 2486  bars needed/day: 262
+
+===== USD_JPY =====
+-- TWF FULL --
+  A fixed 09:55                            n=1789 mean=  +1.81pip PF=1.156 t=+2.14
+  B fixed 05:35                            n=1789 mean=  +0.81pip PF=1.089 t=+1.25
+  Trail5 P (stopped 100%)                  n=1789 mean=  -0.46pip PF=0.952 t=-0.71
+    Trail5 P - A                           n=1789 mean=  -2.27pip PF=0.738 t=-4.56
+    Trail5 P - B                           n=1789 mean=  -1.27pip PF=0.451 t=-13.55
+  Trail5 O (stopped 100%)                  n=1789 mean=  -0.57pip PF=0.942 t=-0.87
+    Trail5 O - A                           n=1789 mean=  -2.37pip PF=0.728 t=-4.75
+    Trail5 O - B                           n=1789 mean=  -1.38pip PF=0.407 t=-15.56
+  Trail10 P (stopped 89%)                  n=1789 mean=  -1.12pip PF=0.893 t=-1.69
+    Trail10 P - A                          n=1789 mean=  -2.92pip PF=0.647 t=-6.08
+    Trail10 P - B                          n=1789 mean=  -1.93pip PF=0.564 t=-9.77
+  Trail10 O (stopped 89%)                  n=1789 mean=  -1.21pip PF=0.884 t=-1.83
+    Trail10 O - A                          n=1789 mean=  -3.01pip PF=0.640 t=-6.25
+    Trail10 O - B                          n=1789 mean=  -2.02pip PF=0.544 t=-10.52
+  Trail15 P (stopped 68%)                  n=1789 mean=  -0.10pip PF=0.991 t=-0.14
+    Trail15 P - A                          n=1789 mean=  -1.90pip PF=0.699 t=-4.34
+    Trail15 P - B                          n=1789 mean=  -0.91pip PF=0.832 t=-3.08
+  Trail15 O (stopped 68%)                  n=1789 mean=  -0.17pip PF=0.984 t=-0.25
+    Trail15 O - A                          n=1789 mean=  -1.98pip PF=0.689 t=-4.51
+    Trail15 O - B                          n=1789 mean=  -0.98pip PF=0.818 t=-3.38
+  Trail20 P (stopped 48%)                  n=1789 mean=  +0.74pip PF=1.069 t=+1.02
+    Trail20 P - A                          n=1789 mean=  -1.06pip PF=0.764 t=-2.70
+    Trail20 P - B                          n=1789 mean=  -0.07pip PF=0.989 t=-0.19
+  Trail20 O (stopped 48%)                  n=1789 mean=  +0.70pip PF=1.065 t=+0.96
+    Trail20 O - A                          n=1789 mean=  -1.11pip PF=0.756 t=-2.81
+    Trail20 O - B                          n=1789 mean=  -0.11pip PF=0.981 t=-0.32
+-- TWF POST --
+  A fixed 09:55                            n= 939 mean=  +3.43pip PF=1.294 t=+2.70
+  B fixed 05:35                            n= 939 mean=  +2.01pip PF=1.222 t=+2.12
+  Trail5 P (stopped 100%)                  n= 939 mean=  +0.69pip PF=1.072 t=+0.73
+    Trail5 P - A                           n= 939 mean=  -2.73pip PF=0.715 t=-3.63
+    Trail5 P - B                           n= 939 mean=  -1.32pip PF=0.445 t=-10.16
+  Trail5 O (stopped 100%)                  n= 939 mean=  +0.58pip PF=1.060 t=+0.61
+    Trail5 O - A                           n= 939 mean=  -2.85pip PF=0.706 t=-3.76
+    Trail5 O - B                           n= 939 mean=  -1.44pip PF=0.397 t=-11.78
+  Trail10 P (stopped 91%)                  n= 939 mean=  -0.48pip PF=0.955 t=-0.50
+    Trail10 P - A                          n= 939 mean=  -3.91pip PF=0.599 t=-5.30
+    Trail10 P - B                          n= 939 mean=  -2.49pip PF=0.468 t=-9.29
+  Trail10 O (stopped 91%)                  n= 939 mean=  -0.62pip PF=0.942 t=-0.64
+    Trail10 O - A                          n= 939 mean=  -4.04pip PF=0.590 t=-5.47
+    Trail10 O - B                          n= 939 mean=  -2.63pip PF=0.439 t=-10.29
+  Trail15 P (stopped 74%)                  n= 939 mean=  +0.49pip PF=1.045 t=+0.49
+    Trail15 P - A                          n= 939 mean=  -2.94pip PF=0.631 t=-4.27
+    Trail15 P - B                          n= 939 mean=  -1.53pip PF=0.738 t=-3.70
+  Trail15 O (stopped 74%)                  n= 939 mean=  +0.37pip PF=1.035 t=+0.38
+    Trail15 O - A                          n= 939 mean=  -3.05pip PF=0.620 t=-4.43
+    Trail15 O - B                          n= 939 mean=  -1.64pip PF=0.719 t=-4.04
+  Trail20 P (stopped 55%)                  n= 939 mean=  +1.49pip PF=1.136 t=+1.40
+    Trail20 P - A                          n= 939 mean=  -1.94pip PF=0.680 t=-3.08
+    Trail20 P - B                          n= 939 mean=  -0.53pip PF=0.918 t=-1.03
+  Trail20 O (stopped 56%)                  n= 939 mean=  +1.43pip PF=1.131 t=+1.34
+    Trail20 O - A                          n= 939 mean=  -2.00pip PF=0.672 t=-3.18
+    Trail20 O - B                          n= 939 mean=  -0.59pip PF=0.908 t=-1.15
+-- THU FULL --
+  A fixed 09:55                            n= 599 mean=  -3.30pip PF=0.818 t=-1.65
+  B fixed 05:35                            n= 599 mean=  +1.65pip PF=1.132 t=+0.99
+  Trail5 P (stopped 100%)                  n= 599 mean=  +0.34pip PF=1.026 t=+0.20
+    Trail5 P - A                           n= 599 mean=  +3.64pip PF=1.506 t=+3.34
+    Trail5 P - B                           n= 599 mean=  -1.31pip PF=0.437 t=-8.06
+  Trail5 O (stopped 100%)                  n= 599 mean=  +0.31pip PF=1.024 t=+0.18
+    Trail5 O - A                           n= 599 mean=  +3.61pip PF=1.500 t=+3.31
+    Trail5 O - B                           n= 599 mean=  -1.34pip PF=0.415 t=-8.52
+  Trail10 P (stopped 93%)                  n= 599 mean=  -1.43pip PF=0.901 t=-0.84
+    Trail10 P - A                          n= 599 mean=  +1.87pip PF=1.263 t=+1.78
+    Trail10 P - B                          n= 599 mean=  -3.08pip PF=0.405 t=-9.00
+  Trail10 O (stopped 93%)                  n= 599 mean=  -1.59pip PF=0.889 t=-0.94
+    Trail10 O - A                          n= 599 mean=  +1.70pip PF=1.234 t=+1.62
+    Trail10 O - B                          n= 599 mean=  -3.25pip PF=0.372 t=-10.42
+  Trail15 P (stopped 75%)                  n= 599 mean=  -1.78pip PF=0.879 t=-1.05
+    Trail15 P - A                          n= 599 mean=  +1.51pip PF=1.253 t=+1.53
+    Trail15 P - B                          n= 599 mean=  -3.44pip PF=0.505 t=-7.00
+  Trail15 O (stopped 75%)                  n= 599 mean=  -1.94pip PF=0.868 t=-1.15
+    Trail15 O - A                          n= 599 mean=  +1.36pip PF=1.224 t=+1.38
+    Trail15 O - B                          n= 599 mean=  -3.59pip PF=0.483 t=-7.52
+  Trail20 P (stopped 59%)                  n= 599 mean=  -1.65pip PF=0.892 t=-0.95
+    Trail20 P - A                          n= 599 mean=  +1.65pip PF=1.374 t=+1.86
+    Trail20 P - B                          n= 599 mean=  -3.30pip PF=0.591 t=-5.25
+  Trail20 O (stopped 59%)                  n= 599 mean=  -1.81pip PF=0.881 t=-1.05
+    Trail20 O - A                          n= 599 mean=  +1.48pip PF=1.330 t=+1.69
+    Trail20 O - B                          n= 599 mean=  -3.47pip PF=0.571 t=-5.63
+-- THU POST --
+  A fixed 09:55                            n= 318 mean=  -3.51pip PF=0.809 t=-1.23
+  B fixed 05:35                            n= 318 mean=  +4.17pip PF=1.352 t=+1.68
+  Trail5 P (stopped 100%)                  n= 318 mean=  +2.86pip PF=1.230 t=+1.14
+    Trail5 P - A                           n= 318 mean=  +6.37pip PF=1.940 t=+3.85
+    Trail5 P - B                           n= 318 mean=  -1.31pip PF=0.452 t=-5.52
+  Trail5 O (stopped 100%)                  n= 318 mean=  +2.83pip PF=1.228 t=+1.13
+    Trail5 O - A                           n= 318 mean=  +6.34pip PF=1.936 t=+3.83
+    Trail5 O - B                           n= 318 mean=  -1.34pip PF=0.429 t=-5.86
+  Trail10 P (stopped 92%)                  n= 318 mean=  +0.63pip PF=1.047 t=+0.25
+    Trail10 P - A                          n= 318 mean=  +4.14pip PF=1.587 t=+2.53
+    Trail10 P - B                          n= 318 mean=  -3.54pip PF=0.329 t=-8.72
+  Trail10 O (stopped 92%)                  n= 318 mean=  +0.62pip PF=1.046 t=+0.25
+    Trail10 O - A                          n= 318 mean=  +4.13pip PF=1.585 t=+2.53
+    Trail10 O - B                          n= 318 mean=  -3.55pip PF=0.326 t=-8.83
+  Trail15 P (stopped 79%)                  n= 318 mean=  -0.87pip PF=0.938 t=-0.36
+    Trail15 P - A                          n= 318 mean=  +2.64pip PF=1.383 t=+1.67
+    Trail15 P - B                          n= 318 mean=  -5.03pip PF=0.334 t=-8.55
+  Trail15 O (stopped 79%)                  n= 318 mean=  -0.99pip PF=0.930 t=-0.40
+    Trail15 O - A                          n= 318 mean=  +2.52pip PF=1.366 t=+1.61
+    Trail15 O - B                          n= 318 mean=  -5.15pip PF=0.319 t=-8.94
+  Trail20 P (stopped 66%)                  n= 318 mean=  -0.76pip PF=0.948 t=-0.30
+    Trail20 P - A                          n= 318 mean=  +2.75pip PF=1.525 t=+1.94
+    Trail20 P - B                          n= 318 mean=  -4.93pip PF=0.451 t=-5.70
+  Trail20 O (stopped 66%)                  n= 318 mean=  -0.90pip PF=0.939 t=-0.36
+    Trail20 O - A                          n= 318 mean=  +2.60pip PF=1.495 t=+1.86
+    Trail20 O - B                          n= 318 mean=  -5.07pip PF=0.435 t=-6.01
+-- GOTOBI_ALL FULL --
+  A fixed 09:55                            n= 464 mean=  +5.30pip PF=1.464 t=+2.87
+  B fixed 05:35                            n= 464 mean=  +3.28pip PF=1.344 t=+2.06
+  Trail5 P (stopped 100%)                  n= 464 mean=  +2.08pip PF=1.209 t=+1.31
+    Trail5 P - A                           n= 464 mean=  -3.21pip PF=0.660 t=-3.29
+    Trail5 P - B                           n= 464 mean=  -1.20pip PF=0.472 t=-6.43
+  Trail5 O (stopped 100%)                  n= 464 mean=  +2.03pip PF=1.203 t=+1.28
+    Trail5 O - A                           n= 464 mean=  -3.26pip PF=0.656 t=-3.31
+    Trail5 O - B                           n= 464 mean=  -1.25pip PF=0.445 t=-7.02
+  Trail10 P (stopped 89%)                  n= 464 mean=  +1.41pip PF=1.132 t=+0.88
+    Trail10 P - A                          n= 464 mean=  -3.88pip PF=0.574 t=-4.14
+    Trail10 P - B                          n= 464 mean=  -1.87pip PF=0.576 t=-4.79
+  Trail10 O (stopped 89%)                  n= 464 mean=  +1.31pip PF=1.123 t=+0.82
+    Trail10 O - A                          n= 464 mean=  -3.99pip PF=0.567 t=-4.23
+    Trail10 O - B                          n= 464 mean=  -1.97pip PF=0.552 t=-5.26
+  Trail15 P (stopped 67%)                  n= 464 mean=  +3.30pip PF=1.316 t=+2.02
+    Trail15 P - A                          n= 464 mean=  -2.00pip PF=0.691 t=-2.37
+    Trail15 P - B                          n= 464 mean=  +0.02pip PF=1.004 t=+0.04
+  Trail15 O (stopped 67%)                  n= 464 mean=  +3.19pip PF=1.305 t=+1.96
+    Trail15 O - A                          n= 464 mean=  -2.11pip PF=0.679 t=-2.50
+    Trail15 O - B                          n= 464 mean=  -0.09pip PF=0.981 t=-0.16
+  Trail20 P (stopped 46%)                  n= 464 mean=  +4.15pip PF=1.392 t=+2.50
+    Trail20 P - A                          n= 464 mean=  -1.15pip PF=0.752 t=-1.49
+    Trail20 P - B                          n= 464 mean=  +0.87pip PF=1.165 t=+1.30
+  Trail20 O (stopped 47%)                  n= 464 mean=  +4.09pip PF=1.386 t=+2.47
+    Trail20 O - A                          n= 464 mean=  -1.21pip PF=0.742 t=-1.57
+    Trail20 O - B                          n= 464 mean=  +0.81pip PF=1.154 t=+1.22
+-- GOTOBI_ALL POST --
+  A fixed 09:55                            n= 244 mean=  +4.72pip PF=1.396 t=+1.85
+  B fixed 05:35                            n= 244 mean=  +5.00pip PF=1.535 t=+2.12
+  Trail5 P (stopped 100%)                  n= 244 mean=  +3.59pip PF=1.362 t=+1.52
+    Trail5 P - A                           n= 244 mean=  -1.13pip PF=0.876 t=-0.77
+    Trail5 P - B                           n= 244 mean=  -1.41pip PF=0.407 t=-5.75
+  Trail5 O (stopped 100%)                  n= 244 mean=  +3.53pip PF=1.355 t=+1.50
+    Trail5 O - A                           n= 244 mean=  -1.19pip PF=0.870 t=-0.80
+    Trail5 O - B                           n= 244 mean=  -1.47pip PF=0.380 t=-6.31
+  Trail10 P (stopped 91%)                  n= 244 mean=  +2.14pip PF=1.199 t=+0.91
+    Trail10 P - A                          n= 244 mean=  -2.58pip PF=0.723 t=-1.81
+    Trail10 P - B                          n= 244 mean=  -2.86pip PF=0.395 t=-5.88
+  Trail10 O (stopped 91%)                  n= 244 mean=  +1.97pip PF=1.183 t=+0.84
+    Trail10 O - A                          n= 244 mean=  -2.74pip PF=0.710 t=-1.92
+    Trail10 O - B                          n= 244 mean=  -3.02pip PF=0.361 t=-6.76
+  Trail15 P (stopped 77%)                  n= 244 mean=  +3.36pip PF=1.318 t=+1.43
+    Trail15 P - A                          n= 244 mean=  -1.36pip PF=0.818 t=-1.04
+    Trail15 P - B                          n= 244 mean=  -1.64pip PF=0.713 t=-2.03
+  Trail15 O (stopped 77%)                  n= 244 mean=  +3.21pip PF=1.304 t=+1.38
+    Trail15 O - A                          n= 244 mean=  -1.51pip PF=0.801 t=-1.15
+    Trail15 O - B                          n= 244 mean=  -1.79pip PF=0.687 t=-2.28
+  Trail20 P (stopped 58%)                  n= 244 mean=  +3.67pip PF=1.334 t=+1.54
+    Trail20 P - A                          n= 244 mean=  -1.04pip PF=0.826 t=-0.85
+    Trail20 P - B                          n= 244 mean=  -1.32pip PF=0.798 t=-1.39
+  Trail20 O (stopped 58%)                  n= 244 mean=  +3.56pip PF=1.323 t=+1.49
+    Trail20 O - A                          n= 244 mean=  -1.16pip PF=0.810 t=-0.94
+    Trail20 O - B                          n= 244 mean=  -1.44pip PF=0.779 t=-1.54
+
+===== EUR_JPY =====
+-- TWF FULL --
+  A fixed 09:55                            n=1718 mean=  +1.23pip PF=1.094 t=+1.35
+  B fixed 05:35                            n=1718 mean=  +0.27pip PF=1.025 t=+0.37
+  Trail5 P (stopped 100%)                  n=1718 mean=  -0.89pip PF=0.921 t=-1.22
+    Trail5 P - A                           n=1718 mean=  -2.12pip PF=0.763 t=-4.03
+    Trail5 P - B                           n=1718 mean=  -1.16pip PF=0.474 t=-12.12
+  Trail5 O (stopped 100%)                  n=1718 mean=  -0.97pip PF=0.914 t=-1.34
+    Trail5 O - A                           n=1718 mean=  -2.20pip PF=0.756 t=-4.18
+    Trail5 O - B                           n=1718 mean=  -1.24pip PF=0.433 t=-13.83
+  Trail10 P (stopped 97%)                  n=1718 mean=  -3.37pip PF=0.735 t=-4.62
+    Trail10 P - A                          n=1718 mean=  -4.60pip PF=0.551 t=-8.84
+    Trail10 P - B                          n=1718 mean=  -3.64pip PF=0.276 t=-22.74
+  Trail10 O (stopped 97%)                  n=1718 mean=  -3.36pip PF=0.735 t=-4.60
+    Trail10 O - A                          n=1718 mean=  -4.59pip PF=0.553 t=-8.81
+    Trail10 O - B                          n=1718 mean=  -3.63pip PF=0.276 t=-22.76
+  Trail15 P (stopped 80%)                  n=1718 mean=  -2.77pip PF=0.785 t=-3.65
+    Trail15 P - A                          n=1718 mean=  -4.00pip PF=0.544 t=-8.14
+    Trail15 P - B                          n=1718 mean=  -3.04pip PF=0.532 t=-10.81
+  Trail15 O (stopped 80%)                  n=1718 mean=  -2.83pip PF=0.780 t=-3.75
+    Trail15 O - A                          n=1718 mean=  -4.06pip PF=0.539 t=-8.27
+    Trail15 O - B                          n=1718 mean=  -3.10pip PF=0.521 t=-11.23
+  Trail20 P (stopped 57%)                  n=1718 mean=  -0.80pip PF=0.937 t=-1.00
+    Trail20 P - A                          n=1718 mean=  -2.03pip PF=0.656 t=-4.67
+    Trail20 P - B                          n=1718 mean=  -1.07pip PF=0.840 t=-2.89
+  Trail20 O (stopped 58%)                  n=1718 mean=  -0.94pip PF=0.925 t=-1.19
+    Trail20 O - A                          n=1718 mean=  -2.17pip PF=0.637 t=-5.00
+    Trail20 O - B                          n=1718 mean=  -1.21pip PF=0.819 t=-3.37
+-- TWF POST --
+  A fixed 09:55                            n= 923 mean=  +2.52pip PF=1.196 t=+1.90
+  B fixed 05:35                            n= 923 mean=  +0.52pip PF=1.049 t=+0.50
+  Trail5 P (stopped 100%)                  n= 923 mean=  -0.56pip PF=0.949 t=-0.55
+    Trail5 P - A                           n= 923 mean=  -3.08pip PF=0.681 t=-4.18
+    Trail5 P - B                           n= 923 mean=  -1.08pip PF=0.494 t=-8.35
+  Trail5 O (stopped 100%)                  n= 923 mean=  -0.66pip PF=0.941 t=-0.64
+    Trail5 O - A                           n= 923 mean=  -3.18pip PF=0.674 t=-4.29
+    Trail5 O - B                           n= 923 mean=  -1.18pip PF=0.447 t=-9.83
+  Trail10 P (stopped 98%)                  n= 923 mean=  -3.74pip PF=0.709 t=-3.63
+    Trail10 P - A                          n= 923 mean=  -6.25pip PF=0.462 t=-8.48
+    Trail10 P - B                          n= 923 mean=  -4.26pip PF=0.188 t=-22.64
+  Trail10 O (stopped 98%)                  n= 923 mean=  -3.71pip PF=0.711 t=-3.60
+    Trail10 O - A                          n= 923 mean=  -6.22pip PF=0.464 t=-8.43
+    Trail10 O - B                          n= 923 mean=  -4.22pip PF=0.191 t=-22.37
+  Trail15 P (stopped 85%)                  n= 923 mean=  -3.80pip PF=0.715 t=-3.59
+    Trail15 P - A                          n= 923 mean=  -6.32pip PF=0.422 t=-8.82
+    Trail15 P - B                          n= 923 mean=  -4.32pip PF=0.388 t=-12.15
+  Trail15 O (stopped 85%)                  n= 923 mean=  -3.82pip PF=0.714 t=-3.60
+    Trail15 O - A                          n= 923 mean=  -6.33pip PF=0.421 t=-8.85
+    Trail15 O - B                          n= 923 mean=  -4.34pip PF=0.385 t=-12.24
+  Trail20 P (stopped 62%)                  n= 923 mean=  -1.23pip PF=0.905 t=-1.08
+    Trail20 P - A                          n= 923 mean=  -3.74pip PF=0.507 t=-5.86
+    Trail20 P - B                          n= 923 mean=  -1.74pip PF=0.754 t=-3.47
+  Trail20 O (stopped 62%)                  n= 923 mean=  -1.36pip PF=0.895 t=-1.20
+    Trail20 O - A                          n= 923 mean=  -3.87pip PF=0.496 t=-6.05
+    Trail20 O - B                          n= 923 mean=  -1.88pip PF=0.736 t=-3.79
+-- THU FULL --
+  A fixed 09:55                            n= 581 mean=  -0.10pip PF=0.994 t=-0.06
+  B fixed 05:35                            n= 581 mean=  +2.97pip PF=1.269 t=+1.96
+  Trail5 P (stopped 100%)                  n= 581 mean=  +1.90pip PF=1.162 t=+1.25
+    Trail5 P - A                           n= 581 mean=  +2.00pip PF=1.256 t=+1.87
+    Trail5 P - B                           n= 581 mean=  -1.07pip PF=0.490 t=-6.33
+  Trail5 O (stopped 100%)                  n= 581 mean=  +1.80pip PF=1.153 t=+1.18
+    Trail5 O - A                           n= 581 mean=  +1.90pip PF=1.242 t=+1.77
+    Trail5 O - B                           n= 581 mean=  -1.18pip PF=0.437 t=-7.90
+  Trail10 P (stopped 98%)                  n= 581 mean=  -0.59pip PF=0.955 t=-0.39
+    Trail10 P - A                          n= 581 mean=  -0.49pip PF=0.943 t=-0.47
+    Trail10 P - B                          n= 581 mean=  -3.57pip PF=0.288 t=-12.16
+  Trail10 O (stopped 98%)                  n= 581 mean=  -0.84pip PF=0.936 t=-0.55
+    Trail10 O - A                          n= 581 mean=  -0.74pip PF=0.916 t=-0.70
+    Trail10 O - B                          n= 581 mean=  -3.81pip PF=0.239 t=-14.79
+  Trail15 P (stopped 86%)                  n= 581 mean=  -1.77pip PF=0.875 t=-1.13
+    Trail15 P - A                          n= 581 mean=  -1.67pip PF=0.799 t=-1.69
+    Trail15 P - B                          n= 581 mean=  -4.74pip PF=0.357 t=-10.43
+  Trail15 O (stopped 86%)                  n= 581 mean=  -1.93pip PF=0.863 t=-1.24
+    Trail15 O - A                          n= 581 mean=  -1.83pip PF=0.783 t=-1.85
+    Trail15 O - B                          n= 581 mean=  -4.91pip PF=0.334 t=-11.39
+  Trail20 P (stopped 67%)                  n= 581 mean=  -1.22pip PF=0.912 t=-0.78
+    Trail20 P - A                          n= 581 mean=  -1.12pip PF=0.830 t=-1.22
+    Trail20 P - B                          n= 581 mean=  -4.20pip PF=0.501 t=-7.06
+  Trail20 O (stopped 67%)                  n= 581 mean=  -1.27pip PF=0.909 t=-0.81
+    Trail20 O - A                          n= 581 mean=  -1.17pip PF=0.824 t=-1.27
+    Trail20 O - B                          n= 581 mean=  -4.24pip PF=0.495 t=-7.18
+-- THU POST --
+  A fixed 09:55                            n= 309 mean=  -3.06pip PF=0.826 t=-1.21
+  B fixed 05:35                            n= 309 mean=  +2.04pip PF=1.169 t=+0.91
+  Trail5 P (stopped 100%)                  n= 309 mean=  +1.03pip PF=1.080 t=+0.46
+    Trail5 P - A                           n= 309 mean=  +4.09pip PF=1.570 t=+2.72
+    Trail5 P - B                           n= 309 mean=  -1.01pip PF=0.509 t=-4.54
+  Trail5 O (stopped 100%)                  n= 309 mean=  +1.01pip PF=1.079 t=+0.45
+    Trail5 O - A                           n= 309 mean=  +4.07pip PF=1.567 t=+2.70
+    Trail5 O - B                           n= 309 mean=  -1.03pip PF=0.494 t=-4.71
+  Trail10 P (stopped 98%)                  n= 309 mean=  -2.12pip PF=0.850 t=-0.95
+    Trail10 P - A                          n= 309 mean=  +0.94pip PF=1.112 t=+0.63
+    Trail10 P - B                          n= 309 mean=  -4.16pip PF=0.198 t=-12.83
+  Trail10 O (stopped 98%)                  n= 309 mean=  -2.15pip PF=0.848 t=-0.96
+    Trail10 O - A                          n= 309 mean=  +0.91pip PF=1.109 t=+0.61
+    Trail10 O - B                          n= 309 mean=  -4.19pip PF=0.191 t=-13.12
+  Trail15 P (stopped 89%)                  n= 309 mean=  -4.13pip PF=0.732 t=-1.84
+    Trail15 P - A                          n= 309 mean=  -1.06pip PF=0.877 t=-0.75
+    Trail15 P - B                          n= 309 mean=  -6.17pip PF=0.234 t=-11.29
+  Trail15 O (stopped 89%)                  n= 309 mean=  -4.16pip PF=0.730 t=-1.86
+    Trail15 O - A                          n= 309 mean=  -1.10pip PF=0.873 t=-0.77
+    Trail15 O - B                          n= 309 mean=  -6.20pip PF=0.229 t=-11.45
+  Trail20 P (stopped 77%)                  n= 309 mean=  -5.14pip PF=0.678 t=-2.28
+    Trail20 P - A                          n= 309 mean=  -2.08pip PF=0.751 t=-1.52
+    Trail20 P - B                          n= 309 mean=  -7.19pip PF=0.268 t=-10.21
+  Trail20 O (stopped 77%)                  n= 309 mean=  -5.16pip PF=0.677 t=-2.29
+    Trail20 O - A                          n= 309 mean=  -2.10pip PF=0.749 t=-1.53
+    Trail20 O - B                          n= 309 mean=  -7.20pip PF=0.265 t=-10.26
+-- GOTOBI_ALL FULL --
+  A fixed 09:55                            n= 446 mean=  +6.53pip PF=1.611 t=+3.52
+  B fixed 05:35                            n= 446 mean=  +3.84pip PF=1.407 t=+2.44
+  Trail5 P (stopped 100%)                  n= 446 mean=  +2.63pip PF=1.263 t=+1.69
+    Trail5 P - A                           n= 446 mean=  -3.90pip PF=0.617 t=-3.76
+    Trail5 P - B                           n= 446 mean=  -1.21pip PF=0.444 t=-6.89
+  Trail5 O (stopped 100%)                  n= 446 mean=  +2.58pip PF=1.257 t=+1.65
+    Trail5 O - A                           n= 446 mean=  -3.95pip PF=0.613 t=-3.80
+    Trail5 O - B                           n= 446 mean=  -1.26pip PF=0.415 t=-7.51
+  Trail10 P (stopped 96%)                  n= 446 mean=  +0.44pip PF=1.039 t=+0.28
+    Trail10 P - A                          n= 446 mean=  -6.09pip PF=0.457 t=-6.01
+    Trail10 P - B                          n= 446 mean=  -3.40pip PF=0.302 t=-10.67
+  Trail10 O (stopped 96%)                  n= 446 mean=  +0.40pip PF=1.035 t=+0.26
+    Trail10 O - A                          n= 446 mean=  -6.13pip PF=0.455 t=-6.04
+    Trail10 O - B                          n= 446 mean=  -3.44pip PF=0.294 t=-10.90
+  Trail15 P (stopped 79%)                  n= 446 mean=  +1.47pip PF=1.133 t=+0.92
+    Trail15 P - A                          n= 446 mean=  -5.06pip PF=0.472 t=-5.23
+    Trail15 P - B                          n= 446 mean=  -2.37pip PF=0.610 t=-4.20
+  Trail15 O (stopped 79%)                  n= 446 mean=  +1.40pip PF=1.127 t=+0.88
+    Trail15 O - A                          n= 446 mean=  -5.13pip PF=0.469 t=-5.28
+    Trail15 O - B                          n= 446 mean=  -2.44pip PF=0.599 t=-4.46
+  Trail20 P (stopped 58%)                  n= 446 mean=  +3.75pip PF=1.352 t=+2.24
+    Trail20 P - A                          n= 446 mean=  -2.78pip PF=0.579 t=-3.12
+    Trail20 P - B                          n= 446 mean=  -0.10pip PF=0.985 t=-0.12
+  Trail20 O (stopped 58%)                  n= 446 mean=  +3.54pip PF=1.333 t=+2.15
+    Trail20 O - A                          n= 446 mean=  -2.99pip PF=0.553 t=-3.43
+    Trail20 O - B                          n= 446 mean=  -0.30pip PF=0.952 t=-0.41
+-- GOTOBI_ALL POST --
+  A fixed 09:55                            n= 239 mean=  +6.80pip PF=1.625 t=+2.50
+  B fixed 05:35                            n= 239 mean=  +5.55pip PF=1.623 t=+2.41
+  Trail5 P (stopped 100%)                  n= 239 mean=  +4.40pip PF=1.466 t=+1.93
+    Trail5 P - A                           n= 239 mean=  -2.40pip PF=0.750 t=-1.67
+    Trail5 P - B                           n= 239 mean=  -1.15pip PF=0.462 t=-4.82
+  Trail5 O (stopped 100%)                  n= 239 mean=  +4.32pip PF=1.454 t=+1.89
+    Trail5 O - A                           n= 239 mean=  -2.48pip PF=0.743 t=-1.72
+    Trail5 O - B                           n= 239 mean=  -1.23pip PF=0.421 t=-5.50
+  Trail10 P (stopped 97%)                  n= 239 mean=  +1.37pip PF=1.127 t=+0.60
+    Trail10 P - A                          n= 239 mean=  -5.43pip PF=0.510 t=-3.86
+    Trail10 P - B                          n= 239 mean=  -4.18pip PF=0.187 t=-11.65
+  Trail10 O (stopped 97%)                  n= 239 mean=  +1.37pip PF=1.127 t=+0.60
+    Trail10 O - A                          n= 239 mean=  -5.43pip PF=0.510 t=-3.86
+    Trail10 O - B                          n= 239 mean=  -4.18pip PF=0.187 t=-11.65
+  Trail15 P (stopped 87%)                  n= 239 mean=  +0.78pip PF=1.070 t=+0.34
+    Trail15 P - A                          n= 239 mean=  -6.02pip PF=0.454 t=-4.33
+    Trail15 P - B                          n= 239 mean=  -4.77pip PF=0.335 t=-7.15
+  Trail15 O (stopped 87%)                  n= 239 mean=  +0.79pip PF=1.070 t=+0.35
+    Trail15 O - A                          n= 239 mean=  -6.01pip PF=0.454 t=-4.32
+    Trail15 O - B                          n= 239 mean=  -4.77pip PF=0.335 t=-7.14
+  Trail20 P (stopped 67%)                  n= 239 mean=  +2.71pip PF=1.248 t=+1.15
+    Trail20 P - A                          n= 239 mean=  -4.09pip PF=0.504 t=-3.20
+    Trail20 P - B                          n= 239 mean=  -2.84pip PF=0.615 t=-3.08
+  Trail20 O (stopped 68%)                  n= 239 mean=  +2.58pip PF=1.236 t=+1.10
+    Trail20 O - A                          n= 239 mean=  -4.22pip PF=0.496 t=-3.30
+    Trail20 O - B                          n= 239 mean=  -2.98pip PF=0.598 t=-3.25
+
+===== GBP_JPY =====
+-- TWF FULL --
+  A fixed 09:55                            n=1818 mean=  +1.63pip PF=1.093 t=+1.30
+  B fixed 05:35                            n=1818 mean=  +0.66pip PF=1.046 t=+0.67
+  Trail5 P (stopped 100%)                  n=1818 mean=  +0.00pip PF=1.000 t=+0.00
+    Trail5 P - A                           n=1818 mean=  -1.63pip PF=0.854 t=-2.17
+    Trail5 P - B                           n=1818 mean=  -0.66pip PF=0.672 t=-6.48
+  Trail5 O (stopped 100%)                  n=1818 mean=  -0.25pip PF=0.983 t=-0.25
+    Trail5 O - A                           n=1818 mean=  -1.88pip PF=0.833 t=-2.50
+    Trail5 O - B                           n=1818 mean=  -0.91pip PF=0.547 t=-10.37
+  Trail10 P (stopped 99%)                  n=1818 mean=  -2.56pip PF=0.841 t=-2.59
+    Trail10 P - A                          n=1818 mean=  -4.19pip PF=0.666 t=-5.63
+    Trail10 P - B                          n=1818 mean=  -3.22pip PF=0.325 t=-19.30
+  Trail10 O (stopped 99%)                  n=1818 mean=  -2.70pip PF=0.833 t=-2.73
+    Trail10 O - A                          n=1818 mean=  -4.33pip PF=0.657 t=-5.83
+    Trail10 O - B                          n=1818 mean=  -3.36pip PF=0.296 t=-22.16
+  Trail15 P (stopped 94%)                  n=1818 mean=  -4.46pip PF=0.743 t=-4.47
+    Trail15 P - A                          n=1818 mean=  -6.09pip PF=0.541 t=-8.25
+    Trail15 P - B                          n=1818 mean=  -5.12pip PF=0.311 t=-21.08
+  Trail15 O (stopped 94%)                  n=1818 mean=  -4.54pip PF=0.739 t=-4.55
+    Trail15 O - A                          n=1818 mean=  -6.17pip PF=0.536 t=-8.38
+    Trail15 O - B                          n=1818 mean=  -5.20pip PF=0.301 t=-21.78
+  Trail20 P (stopped 80%)                  n=1818 mean=  -3.73pip PF=0.788 t=-3.62
+    Trail20 P - A                          n=1818 mean=  -5.36pip PF=0.538 t=-7.59
+    Trail20 P - B                          n=1818 mean=  -4.39pip PF=0.505 t=-12.13
+  Trail20 O (stopped 80%)                  n=1818 mean=  -3.82pip PF=0.783 t=-3.72
+    Trail20 O - A                          n=1818 mean=  -5.45pip PF=0.532 t=-7.72
+    Trail20 O - B                          n=1818 mean=  -4.48pip PF=0.495 t=-12.65
+-- TWF POST --
+  A fixed 09:55                            n= 945 mean=  +3.05pip PF=1.188 t=+1.83
+  B fixed 05:35                            n= 945 mean=  +1.39pip PF=1.103 t=+1.04
+  Trail5 P (stopped 100%)                  n= 945 mean=  +0.82pip PF=1.060 t=+0.62
+    Trail5 P - A                           n= 945 mean=  -2.23pip PF=0.800 t=-2.43
+    Trail5 P - B                           n= 945 mean=  -0.56pip PF=0.708 t=-4.02
+  Trail5 O (stopped 100%)                  n= 945 mean=  +0.61pip PF=1.044 t=+0.46
+    Trail5 O - A                           n= 945 mean=  -2.44pip PF=0.783 t=-2.67
+    Trail5 O - B                           n= 945 mean=  -0.78pip PF=0.594 t=-6.42
+  Trail10 P (stopped 100%)                 n= 945 mean=  -2.02pip PF=0.866 t=-1.51
+    Trail10 P - A                          n= 945 mean=  -5.07pip PF=0.599 t=-5.69
+    Trail10 P - B                          n= 945 mean=  -3.41pip PF=0.295 t=-15.83
+  Trail10 O (stopped 100%)                 n= 945 mean=  -2.06pip PF=0.864 t=-1.55
+    Trail10 O - A                          n= 945 mean=  -5.11pip PF=0.596 t=-5.72
+    Trail10 O - B                          n= 945 mean=  -3.45pip PF=0.287 t=-16.28
+  Trail15 P (stopped 95%)                  n= 945 mean=  -4.77pip PF=0.715 t=-3.55
+    Trail15 P - A                          n= 945 mean=  -7.82pip PF=0.448 t=-8.76
+    Trail15 P - B                          n= 945 mean=  -6.16pip PF=0.224 t=-20.19
+  Trail15 O (stopped 95%)                  n= 945 mean=  -4.81pip PF=0.713 t=-3.58
+    Trail15 O - A                          n= 945 mean=  -7.86pip PF=0.446 t=-8.81
+    Trail15 O - B                          n= 945 mean=  -6.19pip PF=0.219 t=-20.49
+  Trail20 P (stopped 83%)                  n= 945 mean=  -4.58pip PF=0.731 t=-3.31
+    Trail20 P - A                          n= 945 mean=  -7.63pip PF=0.412 t=-9.03
+    Trail20 P - B                          n= 945 mean=  -5.97pip PF=0.386 t=-12.32
+  Trail20 O (stopped 83%)                  n= 945 mean=  -4.71pip PF=0.724 t=-3.43
+    Trail20 O - A                          n= 945 mean=  -7.76pip PF=0.407 t=-9.14
+    Trail20 O - B                          n= 945 mean=  -6.10pip PF=0.373 t=-13.09
+-- THU FULL --
+  A fixed 09:55                            n= 608 mean=  -2.09pip PF=0.903 t=-0.89
+  B fixed 05:35                            n= 608 mean=  +3.37pip PF=1.211 t=+1.59
+  Trail5 P (stopped 100%)                  n= 608 mean=  +3.01pip PF=1.186 t=+1.41
+    Trail5 P - A                           n= 608 mean=  +5.09pip PF=1.558 t=+3.70
+    Trail5 P - B                           n= 608 mean=  -0.37pip PF=0.809 t=-2.00
+  Trail5 O (stopped 100%)                  n= 608 mean=  +2.75pip PF=1.169 t=+1.29
+    Trail5 O - A                           n= 608 mean=  +4.84pip PF=1.523 t=+3.51
+    Trail5 O - B                           n= 608 mean=  -0.62pip PF=0.673 t=-3.83
+  Trail10 P (stopped 100%)                 n= 608 mean=  +0.09pip PF=1.005 t=+0.04
+    Trail10 P - A                          n= 608 mean=  +2.18pip PF=1.211 t=+1.60
+    Trail10 P - B                          n= 608 mean=  -3.28pip PF=0.289 t=-12.33
+  Trail10 O (stopped 100%)                 n= 608 mean=  +0.05pip PF=1.003 t=+0.02
+    Trail10 O - A                          n= 608 mean=  +2.13pip PF=1.205 t=+1.56
+    Trail10 O - B                          n= 608 mean=  -3.33pip PF=0.277 t=-13.23
+  Trail15 P (stopped 96%)                  n= 608 mean=  -2.36pip PF=0.875 t=-1.11
+    Trail15 P - A                          n= 608 mean=  -0.28pip PF=0.974 t=-0.21
+    Trail15 P - B                          n= 608 mean=  -5.74pip PF=0.244 t=-15.04
+  Trail15 O (stopped 96%)                  n= 608 mean=  -2.41pip PF=0.873 t=-1.13
+    Trail15 O - A                          n= 608 mean=  -0.33pip PF=0.969 t=-0.25
+    Trail15 O - B                          n= 608 mean=  -5.79pip PF=0.237 t=-15.37
+  Trail20 P (stopped 88%)                  n= 608 mean=  -3.40pip PF=0.829 t=-1.58
+    Trail20 P - A                          n= 608 mean=  -1.32pip PF=0.872 t=-1.04
+    Trail20 P - B                          n= 608 mean=  -6.78pip PF=0.338 t=-11.63
+  Trail20 O (stopped 88%)                  n= 608 mean=  -3.53pip PF=0.823 t=-1.64
+    Trail20 O - A                          n= 608 mean=  -1.44pip PF=0.861 t=-1.14
+    Trail20 O - B                          n= 608 mean=  -6.90pip PF=0.325 t=-12.32
+-- THU POST --
+  A fixed 09:55                            n= 318 mean=  -3.22pip PF=0.854 t=-0.98
+  B fixed 05:35                            n= 318 mean=  +5.35pip PF=1.348 t=+1.74
+  Trail5 P (stopped 100%)                  n= 318 mean=  +5.02pip PF=1.325 t=+1.62
+    Trail5 P - A                           n= 318 mean=  +8.23pip PF=2.086 t=+4.47
+    Trail5 P - B                           n= 318 mean=  -0.33pip PF=0.828 t=-1.31
+  Trail5 O (stopped 100%)                  n= 318 mean=  +4.80pip PF=1.309 t=+1.55
+    Trail5 O - A                           n= 318 mean=  +8.02pip PF=2.047 t=+4.34
+    Trail5 O - B                           n= 318 mean=  -0.55pip PF=0.712 t=-2.37
+  Trail10 P (stopped 100%)                 n= 318 mean=  +2.11pip PF=1.126 t=+0.68
+    Trail10 P - A                          n= 318 mean=  +5.33pip PF=1.608 t=+2.90
+    Trail10 P - B                          n= 318 mean=  -3.24pip PF=0.289 t=-9.55
+  Trail10 O (stopped 100%)                 n= 318 mean=  +2.11pip PF=1.126 t=+0.68
+    Trail10 O - A                          n= 318 mean=  +5.33pip PF=1.605 t=+2.88
+    Trail10 O - B                          n= 318 mean=  -3.24pip PF=0.284 t=-9.67
+  Trail15 P (stopped 96%)                  n= 318 mean=  -0.89pip PF=0.950 t=-0.29
+    Trail15 P - A                          n= 318 mean=  +2.33pip PF=1.247 t=+1.30
+    Trail15 P - B                          n= 318 mean=  -6.24pip PF=0.196 t=-13.02
+  Trail15 O (stopped 96%)                  n= 318 mean=  -0.91pip PF=0.949 t=-0.30
+    Trail15 O - A                          n= 318 mean=  +2.31pip PF=1.245 t=+1.28
+    Trail15 O - B                          n= 318 mean=  -6.26pip PF=0.192 t=-13.23
+  Trail20 P (stopped 89%)                  n= 318 mean=  -2.85pip PF=0.852 t=-0.92
+    Trail20 P - A                          n= 318 mean=  +0.37pip PF=1.039 t=+0.21
+    Trail20 P - B                          n= 318 mean=  -8.20pip PF=0.240 t=-11.89
+  Trail20 O (stopped 89%)                  n= 318 mean=  -2.90pip PF=0.849 t=-0.94
+    Trail20 O - A                          n= 318 mean=  +0.32pip PF=1.033 t=+0.18
+    Trail20 O - B                          n= 318 mean=  -8.25pip PF=0.235 t=-12.05
+-- GOTOBI_ALL FULL --
+  A fixed 09:55                            n= 472 mean=  +6.06pip PF=1.399 t=+2.50
+  B fixed 05:35                            n= 472 mean=  +3.06pip PF=1.221 t=+1.41
+  Trail5 P (stopped 100%)                  n= 472 mean=  +2.34pip PF=1.165 t=+1.08
+    Trail5 P - A                           n= 472 mean=  -3.72pip PF=0.694 t=-2.94
+    Trail5 P - B                           n= 472 mean=  -0.72pip PF=0.658 t=-3.51
+  Trail5 O (stopped 100%)                  n= 472 mean=  +2.03pip PF=1.142 t=+0.94
+    Trail5 O - A                           n= 472 mean=  -4.03pip PF=0.673 t=-3.19
+    Trail5 O - B                           n= 472 mean=  -1.03pip PF=0.508 t=-5.85
+  Trail10 P (stopped 99%)                  n= 472 mean=  -0.22pip PF=0.986 t=-0.10
+    Trail10 P - A                          n= 472 mean=  -6.28pip PF=0.536 t=-5.06
+    Trail10 P - B                          n= 472 mean=  -3.29pip PF=0.326 t=-9.25
+  Trail10 O (stopped 99%)                  n= 472 mean=  -0.43pip PF=0.972 t=-0.20
+    Trail10 O - A                          n= 472 mean=  -6.49pip PF=0.526 t=-5.22
+    Trail10 O - B                          n= 472 mean=  -3.49pip PF=0.283 t=-11.72
+  Trail15 P (stopped 94%)                  n= 472 mean=  -2.08pip PF=0.875 t=-0.95
+    Trail15 P - A                          n= 472 mean=  -8.13pip PF=0.429 t=-6.57
+    Trail15 P - B                          n= 472 mean=  -5.14pip PF=0.307 t=-10.81
+  Trail15 O (stopped 94%)                  n= 472 mean=  -2.15pip PF=0.870 t=-0.99
+    Trail15 O - A                          n= 472 mean=  -8.21pip PF=0.425 t=-6.66
+    Trail15 O - B                          n= 472 mean=  -5.22pip PF=0.296 t=-11.10
+  Trail20 P (stopped 78%)                  n= 472 mean=  +0.14pip PF=1.009 t=+0.06
+    Trail20 P - A                          n= 472 mean=  -5.91pip PF=0.470 t=-5.29
+    Trail20 P - B                          n= 472 mean=  -2.92pip PF=0.658 t=-3.64
+  Trail20 O (stopped 78%)                  n= 472 mean=  -0.01pip PF=0.999 t=-0.01
+    Trail20 O - A                          n= 472 mean=  -6.07pip PF=0.463 t=-5.37
+    Trail20 O - B                          n= 472 mean=  -3.08pip PF=0.639 t=-4.03
+-- GOTOBI_ALL POST --
+  A fixed 09:55                            n= 244 mean=  +5.80pip PF=1.385 t=+1.63
+  B fixed 05:35                            n= 244 mean=  +5.80pip PF=1.460 t=+1.79
+  Trail5 P (stopped 100%)                  n= 244 mean=  +5.21pip PF=1.407 t=+1.61
+    Trail5 P - A                           n= 244 mean=  -0.59pip PF=0.947 t=-0.31
+    Trail5 P - B                           n= 244 mean=  -0.59pip PF=0.715 t=-2.05
+  Trail5 O (stopped 100%)                  n= 244 mean=  +4.87pip PF=1.377 t=+1.51
+    Trail5 O - A                           n= 244 mean=  -0.93pip PF=0.918 t=-0.49
+    Trail5 O - B                           n= 244 mean=  -0.93pip PF=0.551 t=-3.79
+  Trail10 P (stopped 99%)                  n= 244 mean=  +2.12pip PF=1.149 t=+0.65
+    Trail10 P - A                          n= 244 mean=  -3.68pip PF=0.709 t=-1.98
+    Trail10 P - B                          n= 244 mean=  -3.68pip PF=0.253 t=-9.68
+  Trail10 O (stopped 99%)                  n= 244 mean=  +2.09pip PF=1.146 t=+0.64
+    Trail10 O - A                          n= 244 mean=  -3.71pip PF=0.707 t=-1.99
+    Trail10 O - B                          n= 244 mean=  -3.71pip PF=0.247 t=-9.81
+  Trail15 P (stopped 95%)                  n= 244 mean=  -0.61pip PF=0.961 t=-0.19
+    Trail15 P - A                          n= 244 mean=  -6.41pip PF=0.543 t=-3.43
+    Trail15 P - B                          n= 244 mean=  -6.41pip PF=0.194 t=-11.54
+  Trail15 O (stopped 95%)                  n= 244 mean=  -0.70pip PF=0.956 t=-0.21
+    Trail15 O - A                          n= 244 mean=  -6.49pip PF=0.536 t=-3.49
+    Trail15 O - B                          n= 244 mean=  -6.50pip PF=0.183 t=-11.94
+  Trail20 P (stopped 82%)                  n= 244 mean=  +0.85pip PF=1.056 t=+0.25
+    Trail20 P - A                          n= 244 mean=  -4.95pip PF=0.577 t=-2.89
+    Trail20 P - B                          n= 244 mean=  -4.95pip PF=0.470 t=-4.72
+  Trail20 O (stopped 82%)                  n= 244 mean=  +0.55pip PF=1.036 t=+0.17
+    Trail20 O - A                          n= 244 mean=  -5.25pip PF=0.562 t=-3.01
+    Trail20 O - B                          n= 244 mean=  -5.25pip PF=0.438 t=-5.60
+
+===== AUD_JPY =====
+-- TWF FULL --
+  A fixed 09:55                            n=1834 mean=  -0.57pip PF=0.952 t=-0.73
+  B fixed 05:35                            n=1834 mean=  -0.64pip PF=0.929 t=-1.08
+  Trail5 P (stopped 100%)                  n=1834 mean=  -2.19pip PF=0.777 t=-3.74
+    Trail5 P - A                           n=1834 mean=  -1.62pip PF=0.797 t=-3.48
+    Trail5 P - B                           n=1834 mean=  -1.55pip PF=0.329 t=-19.30
+  Trail5 O (stopped 100%)                  n=1834 mean=  -2.27pip PF=0.770 t=-3.87
+    Trail5 O - A                           n=1834 mean=  -1.70pip PF=0.788 t=-3.64
+    Trail5 O - B                           n=1834 mean=  -1.63pip PF=0.294 t=-21.67
+  Trail10 P (stopped 95%)                  n=1834 mean=  -4.29pip PF=0.622 t=-7.17
+    Trail10 P - A                          n=1834 mean=  -3.73pip PF=0.582 t=-8.12
+    Trail10 P - B                          n=1834 mean=  -3.65pip PF=0.290 t=-22.99
+  Trail10 O (stopped 95%)                  n=1834 mean=  -4.33pip PF=0.619 t=-7.23
+    Trail10 O - A                          n=1834 mean=  -3.77pip PF=0.579 t=-8.20
+    Trail10 O - B                          n=1834 mean=  -3.69pip PF=0.281 t=-23.66
+  Trail15 P (stopped 74%)                  n=1834 mean=  -3.37pip PF=0.712 t=-5.25
+    Trail15 P - A                          n=1834 mean=  -2.80pip PF=0.598 t=-6.68
+    Trail15 P - B                          n=1834 mean=  -2.73pip PF=0.577 t=-9.85
+  Trail15 O (stopped 74%)                  n=1834 mean=  -3.43pip PF=0.706 t=-5.38
+    Trail15 O - A                          n=1834 mean=  -2.87pip PF=0.591 t=-6.83
+    Trail15 O - B                          n=1834 mean=  -2.79pip PF=0.567 t=-10.27
+  Trail20 P (stopped 53%)                  n=1834 mean=  -2.36pip PF=0.799 t=-3.49
+    Trail20 P - A                          n=1834 mean=  -1.79pip PF=0.642 t=-4.81
+    Trail20 P - B                          n=1834 mean=  -1.72pip PF=0.752 t=-5.07
+  Trail20 O (stopped 54%)                  n=1834 mean=  -2.42pip PF=0.794 t=-3.59
+    Trail20 O - A                          n=1834 mean=  -1.85pip PF=0.634 t=-4.97
+    Trail20 O - B                          n=1834 mean=  -1.78pip PF=0.743 t=-5.29
+-- TWF POST --
+  A fixed 09:55                            n= 951 mean=  +0.36pip PF=1.032 t=+0.33
+  B fixed 05:35                            n= 951 mean=  +0.20pip PF=1.023 t=+0.24
+  Trail5 P (stopped 100%)                  n= 951 mean=  -1.56pip PF=0.838 t=-1.87
+    Trail5 P - A                           n= 951 mean=  -1.92pip PF=0.755 t=-3.08
+    Trail5 P - B                           n= 951 mean=  -1.76pip PF=0.263 t=-16.94
+  Trail5 O (stopped 100%)                  n= 951 mean=  -1.59pip PF=0.835 t=-1.91
+    Trail5 O - A                           n= 951 mean=  -1.95pip PF=0.752 t=-3.12
+    Trail5 O - B                           n= 951 mean=  -1.78pip PF=0.249 t=-17.69
+  Trail10 P (stopped 97%)                  n= 951 mean=  -4.56pip PF=0.603 t=-5.42
+    Trail10 P - A                          n= 951 mean=  -4.93pip PF=0.482 t=-7.94
+    Trail10 P - B                          n= 951 mean=  -4.76pip PF=0.166 t=-25.55
+  Trail10 O (stopped 97%)                  n= 951 mean=  -4.57pip PF=0.603 t=-5.42
+    Trail10 O - A                          n= 951 mean=  -4.93pip PF=0.482 t=-7.95
+    Trail10 O - B                          n= 951 mean=  -4.77pip PF=0.164 t=-25.64
+  Trail15 P (stopped 79%)                  n= 951 mean=  -4.42pip PF=0.639 t=-4.89
+    Trail15 P - A                          n= 951 mean=  -4.78pip PF=0.429 t=-8.20
+    Trail15 P - B                          n= 951 mean=  -4.61pip PF=0.385 t=-12.62
+  Trail15 O (stopped 79%)                  n= 951 mean=  -4.50pip PF=0.633 t=-5.00
+    Trail15 O - A                          n= 951 mean=  -4.86pip PF=0.422 t=-8.33
+    Trail15 O - B                          n= 951 mean=  -4.70pip PF=0.373 t=-13.22
+  Trail20 P (stopped 56%)                  n= 951 mean=  -2.94pip PF=0.752 t=-3.15
+    Trail20 P - A                          n= 951 mean=  -3.31pip PF=0.455 t=-6.24
+    Trail20 P - B                          n= 951 mean=  -3.14pip PF=0.587 t=-6.92
+  Trail20 O (stopped 56%)                  n= 951 mean=  -2.97pip PF=0.750 t=-3.18
+    Trail20 O - A                          n= 951 mean=  -3.33pip PF=0.453 t=-6.29
+    Trail20 O - B                          n= 951 mean=  -3.17pip PF=0.584 t=-7.00
+-- THU FULL --
+  A fixed 09:55                            n= 614 mean=  -2.47pip PF=0.839 t=-1.49
+  B fixed 05:35                            n= 614 mean=  +1.28pip PF=1.125 t=+0.94
+  Trail5 P (stopped 100%)                  n= 614 mean=  +0.27pip PF=1.025 t=+0.19
+    Trail5 P - A                           n= 614 mean=  +2.74pip PF=1.389 t=+2.70
+    Trail5 P - B                           n= 614 mean=  -1.01pip PF=0.520 t=-3.59
+  Trail5 O (stopped 100%)                  n= 614 mean=  +0.27pip PF=1.025 t=+0.20
+    Trail5 O - A                           n= 614 mean=  +2.74pip PF=1.388 t=+2.70
+    Trail5 O - B                           n= 614 mean=  -1.01pip PF=0.524 t=-3.45
+  Trail10 P (stopped 97%)                  n= 614 mean=  -2.55pip PF=0.797 t=-1.83
+    Trail10 P - A                          n= 614 mean=  -0.08pip PF=0.990 t=-0.08
+    Trail10 P - B                          n= 614 mean=  -3.83pip PF=0.274 t=-10.55
+  Trail10 O (stopped 97%)                  n= 614 mean=  -2.54pip PF=0.798 t=-1.82
+    Trail10 O - A                          n= 614 mean=  -0.07pip PF=0.991 t=-0.07
+    Trail10 O - B                          n= 614 mean=  -3.82pip PF=0.275 t=-10.48
+  Trail15 P (stopped 87%)                  n= 614 mean=  -3.53pip PF=0.743 t=-2.45
+    Trail15 P - A                          n= 614 mean=  -1.05pip PF=0.862 t=-1.13
+    Trail15 P - B                          n= 614 mean=  -4.80pip PF=0.381 t=-9.32
+  Trail15 O (stopped 88%)                  n= 614 mean=  -3.64pip PF=0.735 t=-2.54
+    Trail15 O - A                          n= 614 mean=  -1.17pip PF=0.849 t=-1.25
+    Trail15 O - B                          n= 614 mean=  -4.92pip PF=0.364 t=-9.85
+  Trail20 P (stopped 65%)                  n= 614 mean=  -2.83pip PF=0.802 t=-1.85
+    Trail20 P - A                          n= 614 mean=  -0.36pip PF=0.934 t=-0.44
+    Trail20 P - B                          n= 614 mean=  -4.11pip PF=0.531 t=-6.07
+  Trail20 O (stopped 67%)                  n= 614 mean=  -3.42pip PF=0.762 t=-2.27
+    Trail20 O - A                          n= 614 mean=  -0.95pip PF=0.843 t=-1.14
+    Trail20 O - B                          n= 614 mean=  -4.70pip PF=0.465 t=-7.58
+-- THU POST --
+  A fixed 09:55                            n= 318 mean=  -3.51pip PF=0.774 t=-1.50
+  B fixed 05:35                            n= 318 mean=  +1.45pip PF=1.142 t=+0.70
+  Trail5 P (stopped 100%)                  n= 318 mean=  +0.09pip PF=1.008 t=+0.04
+    Trail5 P - A                           n= 318 mean=  +3.60pip PF=1.581 t=+2.78
+    Trail5 P - B                           n= 318 mean=  -1.36pip PF=0.390 t=-7.10
+  Trail5 O (stopped 100%)                  n= 318 mean=  +0.03pip PF=1.002 t=+0.01
+    Trail5 O - A                           n= 318 mean=  +3.54pip PF=1.569 t=+2.73
+    Trail5 O - B                           n= 318 mean=  -1.42pip PF=0.364 t=-7.66
+  Trail10 P (stopped 98%)                  n= 318 mean=  -3.13pip PF=0.753 t=-1.52
+    Trail10 P - A                          n= 318 mean=  +0.38pip PF=1.050 t=+0.30
+    Trail10 P - B                          n= 318 mean=  -4.58pip PF=0.188 t=-12.83
+  Trail10 O (stopped 98%)                  n= 318 mean=  -3.21pip PF=0.749 t=-1.55
+    Trail10 O - A                          n= 318 mean=  +0.30pip PF=1.040 t=+0.24
+    Trail10 O - B                          n= 318 mean=  -4.66pip PF=0.175 t=-13.39
+  Trail15 P (stopped 89%)                  n= 318 mean=  -5.59pip PF=0.615 t=-2.66
+    Trail15 P - A                          n= 318 mean=  -2.08pip PF=0.748 t=-1.69
+    Trail15 P - B                          n= 318 mean=  -7.04pip PF=0.189 t=-13.90
+  Trail15 O (stopped 90%)                  n= 318 mean=  -5.63pip PF=0.613 t=-2.68
+    Trail15 O - A                          n= 318 mean=  -2.12pip PF=0.745 t=-1.72
+    Trail15 O - B                          n= 318 mean=  -7.08pip PF=0.184 t=-14.15
+  Trail20 P (stopped 68%)                  n= 318 mean=  -5.26pip PF=0.652 t=-2.36
+    Trail20 P - A                          n= 318 mean=  -1.75pip PF=0.731 t=-1.56
+    Trail20 P - B                          n= 318 mean=  -6.71pip PF=0.313 t=-9.25
+  Trail20 O (stopped 69%)                  n= 318 mean=  -5.51pip PF=0.637 t=-2.48
+    Trail20 O - A                          n= 318 mean=  -2.00pip PF=0.704 t=-1.77
+    Trail20 O - B                          n= 318 mean=  -6.96pip PF=0.290 t=-9.90
+-- GOTOBI_ALL FULL --
+  A fixed 09:55                            n= 477 mean=  +2.59pip PF=1.249 t=+1.63
+  B fixed 05:35                            n= 477 mean=  +2.00pip PF=1.240 t=+1.39
+  Trail5 P (stopped 100%)                  n= 477 mean=  +0.34pip PF=1.037 t=+0.24
+    Trail5 P - A                           n= 477 mean=  -2.25pip PF=0.740 t=-2.36
+    Trail5 P - B                           n= 477 mean=  -1.66pip PF=0.288 t=-11.08
+  Trail5 O (stopped 100%)                  n= 477 mean=  +0.26pip PF=1.028 t=+0.18
+    Trail5 O - A                           n= 477 mean=  -2.33pip PF=0.733 t=-2.44
+    Trail5 O - B                           n= 477 mean=  -1.74pip PF=0.255 t=-12.22
+  Trail10 P (stopped 93%)                  n= 477 mean=  -1.24pip PF=0.880 t=-0.87
+    Trail10 P - A                          n= 477 mean=  -3.83pip PF=0.582 t=-4.05
+    Trail10 P - B                          n= 477 mean=  -3.24pip PF=0.354 t=-9.63
+  Trail10 O (stopped 93%)                  n= 477 mean=  -1.24pip PF=0.880 t=-0.87
+    Trail10 O - A                          n= 477 mean=  -3.83pip PF=0.583 t=-4.05
+    Trail10 O - B                          n= 477 mean=  -3.24pip PF=0.354 t=-9.62
+  Trail15 P (stopped 77%)                  n= 477 mean=  -0.88pip PF=0.919 t=-0.59
+    Trail15 P - A                          n= 477 mean=  -3.47pip PF=0.556 t=-3.91
+    Trail15 P - B                          n= 477 mean=  -2.88pip PF=0.566 t=-5.31
+  Trail15 O (stopped 77%)                  n= 477 mean=  -0.91pip PF=0.917 t=-0.61
+    Trail15 O - A                          n= 477 mean=  -3.51pip PF=0.553 t=-3.94
+    Trail15 O - B                          n= 477 mean=  -2.91pip PF=0.560 t=-5.41
+  Trail20 P (stopped 57%)                  n= 477 mean=  +0.31pip PF=1.029 t=+0.20
+    Trail20 P - A                          n= 477 mean=  -2.28pip PF=0.591 t=-2.96
+    Trail20 P - B                          n= 477 mean=  -1.69pip PF=0.766 t=-2.37
+  Trail20 O (stopped 59%)                  n= 477 mean=  -0.03pip PF=0.997 t=-0.02
+    Trail20 O - A                          n= 477 mean=  -2.63pip PF=0.556 t=-3.38
+    Trail20 O - B                          n= 477 mean=  -2.03pip PF=0.720 t=-2.99
+-- GOTOBI_ALL POST --
+  A fixed 09:55                            n= 247 mean=  +2.09pip PF=1.196 t=+0.88
+  B fixed 05:35                            n= 247 mean=  +3.36pip PF=1.420 t=+1.50
+  Trail5 P (stopped 100%)                  n= 247 mean=  +1.67pip PF=1.189 t=+0.75
+    Trail5 P - A                           n= 247 mean=  -0.43pip PF=0.942 t=-0.34
+    Trail5 P - B                           n= 247 mean=  -1.69pip PF=0.285 t=-7.75
+  Trail5 O (stopped 100%)                  n= 247 mean=  +1.65pip PF=1.187 t=+0.74
+    Trail5 O - A                           n= 247 mean=  -0.44pip PF=0.939 t=-0.36
+    Trail5 O - B                           n= 247 mean=  -1.71pip PF=0.277 t=-7.90
+  Trail10 P (stopped 96%)                  n= 247 mean=  -1.10pip PF=0.894 t=-0.50
+    Trail10 P - A                          n= 247 mean=  -3.19pip PF=0.630 t=-2.60
+    Trail10 P - B                          n= 247 mean=  -4.45pip PF=0.199 t=-11.41
+  Trail10 O (stopped 96%)                  n= 247 mean=  -1.10pip PF=0.894 t=-0.50
+    Trail10 O - A                          n= 247 mean=  -3.19pip PF=0.630 t=-2.60
+    Trail10 O - B                          n= 247 mean=  -4.45pip PF=0.199 t=-11.41
+  Trail15 P (stopped 80%)                  n= 247 mean=  -1.55pip PF=0.865 t=-0.67
+    Trail15 P - A                          n= 247 mean=  -3.64pip PF=0.552 t=-3.11
+    Trail15 P - B                          n= 247 mean=  -4.90pip PF=0.361 t=-7.10
+  Trail15 O (stopped 80%)                  n= 247 mean=  -1.58pip PF=0.862 t=-0.69
+    Trail15 O - A                          n= 247 mean=  -3.67pip PF=0.548 t=-3.14
+    Trail15 O - B                          n= 247 mean=  -4.93pip PF=0.357 t=-7.20
+  Trail20 P (stopped 60%)                  n= 247 mean=  -0.83pip PF=0.927 t=-0.35
+    Trail20 P - A                          n= 247 mean=  -2.93pip PF=0.545 t=-2.64
+    Trail20 P - B                          n= 247 mean=  -4.19pip PF=0.490 t=-4.91
+  Trail20 O (stopped 61%)                  n= 247 mean=  -0.97pip PF=0.916 t=-0.40
+    Trail20 O - A                          n= 247 mean=  -3.06pip PF=0.533 t=-2.75
+    Trail20 O - B                          n= 247 mean=  -4.32pip PF=0.477 t=-5.11
+
+===== CHF_JPY =====
+-- TWF FULL --
+  A fixed 09:55                            n=1834 mean=  +0.58pip PF=1.050 t=+0.72
+  B fixed 05:35                            n=1834 mean=  -1.17pip PF=0.887 t=-1.82
+  Trail5 P (stopped 100%)                  n=1834 mean=  -2.35pip PF=0.785 t=-3.67
+    Trail5 P - A                           n=1834 mean=  -2.93pip PF=0.647 t=-6.43
+    Trail5 P - B                           n=1834 mean=  -1.18pip PF=0.463 t=-13.49
+  Trail5 O (stopped 100%)                  n=1834 mean=  -2.40pip PF=0.782 t=-3.73
+    Trail5 O - A                           n=1834 mean=  -2.98pip PF=0.643 t=-6.56
+    Trail5 O - B                           n=1834 mean=  -1.23pip PF=0.436 t=-14.40
+  Trail10 P (stopped 98%)                  n=1834 mean=  -5.55pip PF=0.570 t=-8.63
+    Trail10 P - A                          n=1834 mean=  -6.13pip PF=0.401 t=-13.42
+    Trail10 P - B                          n=1834 mean=  -4.38pip PF=0.190 t=-31.06
+  Trail10 O (stopped 98%)                  n=1834 mean=  -5.60pip PF=0.569 t=-8.67
+    Trail10 O - A                          n=1834 mean=  -6.17pip PF=0.398 t=-13.61
+    Trail10 O - B                          n=1834 mean=  -4.43pip PF=0.180 t=-32.77
+  Trail15 P (stopped 86%)                  n=1834 mean=  -7.26pip PF=0.491 t=-11.01
+    Trail15 P - A                          n=1834 mean=  -7.84pip PF=0.283 t=-17.23
+    Trail15 P - B                          n=1834 mean=  -6.09pip PF=0.233 t=-27.74
+  Trail15 O (stopped 86%)                  n=1834 mean=  -7.27pip PF=0.490 t=-11.02
+    Trail15 O - A                          n=1834 mean=  -7.85pip PF=0.281 t=-17.42
+    Trail15 O - B                          n=1834 mean=  -6.11pip PF=0.229 t=-28.10
+  Trail20 P (stopped 64%)                  n=1834 mean=  -6.32pip PF=0.553 t=-9.13
+    Trail20 P - A                          n=1834 mean=  -6.90pip PF=0.260 t=-15.32
+    Trail20 P - B                          n=1834 mean=  -5.15pip PF=0.410 t=-16.04
+  Trail20 O (stopped 64%)                  n=1834 mean=  -6.42pip PF=0.546 t=-9.34
+    Trail20 O - A                          n=1834 mean=  -7.00pip PF=0.250 t=-15.88
+    Trail20 O - B                          n=1834 mean=  -5.25pip PF=0.397 t=-17.04
+-- TWF POST --
+  A fixed 09:55                            n= 948 mean=  +2.87pip PF=1.245 t=+2.36
+  B fixed 05:35                            n= 948 mean=  +0.33pip PF=1.031 t=+0.33
+  Trail5 P (stopped 100%)                  n= 948 mean=  -0.53pip PF=0.951 t=-0.54
+    Trail5 P - A                           n= 948 mean=  -3.41pip PF=0.630 t=-5.18
+    Trail5 P - B                           n= 948 mean=  -0.86pip PF=0.585 t=-6.59
+  Trail5 O (stopped 100%)                  n= 948 mean=  -0.61pip PF=0.945 t=-0.61
+    Trail5 O - A                           n= 948 mean=  -3.48pip PF=0.626 t=-5.25
+    Trail5 O - B                           n= 948 mean=  -0.93pip PF=0.549 t=-7.26
+  Trail10 P (stopped 99%)                  n= 948 mean=  -3.85pip PF=0.699 t=-3.89
+    Trail10 P - A                          n= 948 mean=  -6.73pip PF=0.404 t=-10.12
+    Trail10 P - B                          n= 948 mean=  -4.18pip PF=0.211 t=-20.63
+  Trail10 O (stopped 99%)                  n= 948 mean=  -3.86pip PF=0.699 t=-3.89
+    Trail10 O - A                          n= 948 mean=  -6.73pip PF=0.404 t=-10.13
+    Trail10 O - B                          n= 948 mean=  -4.19pip PF=0.208 t=-21.14
+  Trail15 P (stopped 94%)                  n= 948 mean=  -7.16pip PF=0.519 t=-7.16
+    Trail15 P - A                          n= 948 mean= -10.03pip PF=0.252 t=-15.06
+    Trail15 P - B                          n= 948 mean=  -7.49pip PF=0.137 t=-28.31
+  Trail15 O (stopped 94%)                  n= 948 mean=  -7.16pip PF=0.518 t=-7.16
+    Trail15 O - A                          n= 948 mean= -10.03pip PF=0.251 t=-15.10
+    Trail15 O - B                          n= 948 mean=  -7.48pip PF=0.136 t=-28.51
+  Trail20 P (stopped 79%)                  n= 948 mean=  -7.64pip PF=0.508 t=-7.38
+    Trail20 P - A                          n= 948 mean= -10.51pip PF=0.200 t=-15.80
+    Trail20 P - B                          n= 948 mean=  -7.97pip PF=0.247 t=-19.51
+  Trail20 O (stopped 79%)                  n= 948 mean=  -7.75pip PF=0.501 t=-7.51
+    Trail20 O - A                          n= 948 mean= -10.62pip PF=0.194 t=-16.08
+    Trail20 O - B                          n= 948 mean=  -8.08pip PF=0.235 t=-20.32
+-- THU FULL --
+  A fixed 09:55                            n= 613 mean=  -2.03pip PF=0.858 t=-1.36
+  B fixed 05:35                            n= 613 mean=  -0.28pip PF=0.976 t=-0.21
+  Trail5 P (stopped 100%)                  n= 613 mean=  -1.50pip PF=0.876 t=-1.14
+    Trail5 P - A                           n= 613 mean=  +0.52pip PF=1.072 t=+0.59
+    Trail5 P - B                           n= 613 mean=  -1.22pip PF=0.434 t=-8.13
+  Trail5 O (stopped 100%)                  n= 613 mean=  -1.62pip PF=0.867 t=-1.23
+    Trail5 O - A                           n= 613 mean=  +0.41pip PF=1.055 t=+0.46
+    Trail5 O - B                           n= 613 mean=  -1.34pip PF=0.379 t=-9.53
+  Trail10 P (stopped 99%)                  n= 613 mean=  -5.09pip PF=0.639 t=-3.84
+    Trail10 P - A                          n= 613 mean=  -3.06pip PF=0.666 t=-3.50
+    Trail10 P - B                          n= 613 mean=  -4.81pip PF=0.138 t=-22.64
+  Trail10 O (stopped 99%)                  n= 613 mean=  -5.10pip PF=0.638 t=-3.86
+    Trail10 O - A                          n= 613 mean=  -3.08pip PF=0.665 t=-3.51
+    Trail10 O - B                          n= 613 mean=  -4.82pip PF=0.133 t=-23.25
+  Trail15 P (stopped 90%)                  n= 613 mean=  -7.10pip PF=0.545 t=-5.26
+    Trail15 P - A                          n= 613 mean=  -5.08pip PF=0.483 t=-6.03
+    Trail15 P - B                          n= 613 mean=  -6.82pip PF=0.195 t=-18.90
+  Trail15 O (stopped 90%)                  n= 613 mean=  -7.15pip PF=0.542 t=-5.32
+    Trail15 O - A                          n= 613 mean=  -5.13pip PF=0.480 t=-6.11
+    Trail15 O - B                          n= 613 mean=  -6.87pip PF=0.186 t=-19.58
+  Trail20 P (stopped 70%)                  n= 613 mean=  -7.08pip PF=0.551 t=-5.17
+    Trail20 P - A                          n= 613 mean=  -5.05pip PF=0.414 t=-6.41
+    Trail20 P - B                          n= 613 mean=  -6.80pip PF=0.309 t=-13.03
+  Trail20 O (stopped 70%)                  n= 613 mean=  -7.19pip PF=0.545 t=-5.25
+    Trail20 O - A                          n= 613 mean=  -5.16pip PF=0.407 t=-6.53
+    Trail20 O - B                          n= 613 mean=  -6.91pip PF=0.297 t=-13.44
+-- THU POST --
+  A fixed 09:55                            n= 316 mean=  -3.13pip PF=0.802 t=-1.42
+  B fixed 05:35                            n= 316 mean=  +0.21pip PF=1.018 t=+0.11
+  Trail5 P (stopped 100%)                  n= 316 mean=  -0.77pip PF=0.938 t=-0.39
+    Trail5 P - A                           n= 316 mean=  +2.36pip PF=1.329 t=+1.74
+    Trail5 P - B                           n= 316 mean=  -0.98pip PF=0.542 t=-4.22
+  Trail5 O (stopped 100%)                  n= 316 mean=  -0.95pip PF=0.923 t=-0.48
+    Trail5 O - A                           n= 316 mean=  +2.17pip PF=1.299 t=+1.60
+    Trail5 O - B                           n= 316 mean=  -1.17pip PF=0.452 t=-5.51
+  Trail10 P (stopped 99%)                  n= 316 mean=  -4.38pip PF=0.692 t=-2.21
+    Trail10 P - A                          n= 316 mean=  -1.25pip PF=0.859 t=-0.92
+    Trail10 P - B                          n= 316 mean=  -4.60pip PF=0.160 t=-14.98
+  Trail10 O (stopped 99%)                  n= 316 mean=  -4.36pip PF=0.693 t=-2.20
+    Trail10 O - A                          n= 316 mean=  -1.23pip PF=0.862 t=-0.90
+    Trail10 O - B                          n= 316 mean=  -4.57pip PF=0.162 t=-14.93
+  Trail15 P (stopped 95%)                  n= 316 mean=  -7.90pip PF=0.514 t=-3.98
+    Trail15 P - A                          n= 316 mean=  -4.77pip PF=0.552 t=-3.59
+    Trail15 P - B                          n= 316 mean=  -8.11pip PF=0.097 t=-20.60
+  Trail15 O (stopped 95%)                  n= 316 mean=  -7.87pip PF=0.513 t=-3.98
+    Trail15 O - A                          n= 316 mean=  -4.74pip PF=0.554 t=-3.57
+    Trail15 O - B                          n= 316 mean=  -8.08pip PF=0.094 t=-20.83
+  Trail20 P (stopped 82%)                  n= 316 mean=  -9.53pip PF=0.453 t=-4.70
+    Trail20 P - A                          n= 316 mean=  -6.40pip PF=0.412 t=-5.03
+    Trail20 P - B                          n= 316 mean=  -9.74pip PF=0.157 t=-15.35
+  Trail20 O (stopped 82%)                  n= 316 mean=  -9.56pip PF=0.451 t=-4.73
+    Trail20 O - A                          n= 316 mean=  -6.43pip PF=0.410 t=-5.06
+    Trail20 O - B                          n= 316 mean=  -9.78pip PF=0.153 t=-15.51
+-- GOTOBI_ALL FULL --
+  A fixed 09:55                            n= 476 mean=  +5.47pip PF=1.607 t=+3.79
+  B fixed 05:35                            n= 476 mean=  +2.42pip PF=1.272 t=+1.90
+  Trail5 P (stopped 100%)                  n= 476 mean=  +1.05pip PF=1.109 t=+0.82
+    Trail5 P - A                           n= 476 mean=  -4.42pip PF=0.528 t=-5.31
+    Trail5 P - B                           n= 476 mean=  -1.37pip PF=0.391 t=-8.40
+  Trail5 O (stopped 100%)                  n= 476 mean=  +0.98pip PF=1.101 t=+0.77
+    Trail5 O - A                           n= 476 mean=  -4.49pip PF=0.523 t=-5.37
+    Trail5 O - B                           n= 476 mean=  -1.44pip PF=0.358 t=-9.28
+  Trail10 P (stopped 97%)                  n= 476 mean=  -2.03pip PF=0.821 t=-1.59
+    Trail10 P - A                          n= 476 mean=  -7.50pip PF=0.327 t=-9.18
+    Trail10 P - B                          n= 476 mean=  -4.45pip PF=0.194 t=-15.72
+  Trail10 O (stopped 97%)                  n= 476 mean=  -2.12pip PF=0.814 t=-1.67
+    Trail10 O - A                          n= 476 mean=  -7.59pip PF=0.325 t=-9.26
+    Trail10 O - B                          n= 476 mean=  -4.54pip PF=0.177 t=-17.15
+  Trail15 P (stopped 85%)                  n= 476 mean=  -3.43pip PF=0.722 t=-2.64
+    Trail15 P - A                          n= 476 mean=  -8.90pip PF=0.236 t=-10.93
+    Trail15 P - B                          n= 476 mean=  -5.85pip PF=0.253 t=-13.62
+  Trail15 O (stopped 85%)                  n= 476 mean=  -3.45pip PF=0.721 t=-2.66
+    Trail15 O - A                          n= 476 mean=  -8.92pip PF=0.233 t=-10.99
+    Trail15 O - B                          n= 476 mean=  -5.87pip PF=0.249 t=-13.74
+  Trail20 P (stopped 63%)                  n= 476 mean=  -1.49pip PF=0.874 t=-1.07
+    Trail20 P - A                          n= 476 mean=  -6.96pip PF=0.240 t=-8.60
+    Trail20 P - B                          n= 476 mean=  -3.91pip PF=0.524 t=-5.63
+  Trail20 O (stopped 63%)                  n= 476 mean=  -1.70pip PF=0.856 t=-1.25
+    Trail20 O - A                          n= 476 mean=  -7.17pip PF=0.217 t=-9.32
+    Trail20 O - B                          n= 476 mean=  -4.12pip PF=0.498 t=-6.54
+-- GOTOBI_ALL POST --
+  A fixed 09:55                            n= 246 mean=  +7.79pip PF=1.857 t=+3.51
+  B fixed 05:35                            n= 246 mean=  +5.52pip PF=1.678 t=+2.92
+  Trail5 P (stopped 100%)                  n= 246 mean=  +4.02pip PF=1.454 t=+2.13
+    Trail5 P - A                           n= 246 mean=  -3.76pip PF=0.621 t=-2.86
+    Trail5 P - B                           n= 246 mean=  -1.50pip PF=0.354 t=-6.77
+  Trail5 O (stopped 100%)                  n= 246 mean=  +3.88pip PF=1.430 t=+2.04
+    Trail5 O - A                           n= 246 mean=  -3.91pip PF=0.611 t=-2.94
+    Trail5 O - B                           n= 246 mean=  -1.65pip PF=0.289 t=-8.26
+  Trail10 P (stopped 100%)                 n= 246 mean=  +0.68pip PF=1.065 t=+0.36
+    Trail10 P - A                          n= 246 mean=  -7.10pip PF=0.399 t=-5.50
+    Trail10 P - B                          n= 246 mean=  -4.84pip PF=0.155 t=-12.47
+  Trail10 O (stopped 100%)                 n= 246 mean=  +0.56pip PF=1.052 t=+0.29
+    Trail10 O - A                          n= 246 mean=  -7.23pip PF=0.395 t=-5.57
+    Trail10 O - B                          n= 246 mean=  -4.97pip PF=0.132 t=-14.54
+  Trail15 P (stopped 93%)                  n= 246 mean=  -2.50pip PF=0.794 t=-1.32
+    Trail15 P - A                          n= 246 mean= -10.28pip PF=0.248 t=-8.01
+    Trail15 P - B                          n= 246 mean=  -8.02pip PF=0.117 t=-16.08
+  Trail15 O (stopped 93%)                  n= 246 mean=  -2.49pip PF=0.795 t=-1.31
+    Trail15 O - A                          n= 246 mean= -10.28pip PF=0.248 t=-8.01
+    Trail15 O - B                          n= 246 mean=  -8.01pip PF=0.117 t=-16.07
+  Trail20 P (stopped 76%)                  n= 246 mean=  -1.94pip PF=0.842 t=-0.98
+    Trail20 P - A                          n= 246 mean=  -9.73pip PF=0.208 t=-7.80
+    Trail20 P - B                          n= 246 mean=  -7.46pip PF=0.277 t=-9.02
+  Trail20 O (stopped 76%)                  n= 246 mean=  -1.94pip PF=0.842 t=-0.98
+    Trail20 O - A                          n= 246 mean=  -9.73pip PF=0.208 t=-7.80
+    Trail20 O - B                          n= 246 mean=  -7.46pip PF=0.277 t=-9.02
