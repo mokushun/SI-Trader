@@ -1,0 +1,42 @@
+
+===== USD_JPY =====
+  FULL exec 08:54ask->09:55bid         n=1836 mean=  +0.23pip PF=1.040 t=+0.60
+  FULL mid  08:54->09:55               n=1836 mean=  +1.95pip PF=1.392 t=+5.03
+  PRE exec 08:54ask->09:55bid          n= 879 mean=  -0.26pip PF=0.950 t=-0.56
+  PRE mid  08:54->09:55                n= 879 mean=  +1.48pip PF=1.339 t=+3.17
+  POST exec 08:54ask->09:55bid         n= 957 mean=  +0.69pip PF=1.108 t=+1.12
+  POST mid  08:54->09:55               n= 957 mean=  +2.39pip PF=1.430 t=+3.92
+  GOTOBI PRE exec                      n= 171 mean=  +1.32pip PF=1.289 t=+1.24
+  GOTOBI POST exec                     n= 184 mean=  -0.46pip PF=0.932 t=-0.36
+
+===== EUR_JPY =====
+  FULL exec 08:54ask->09:55bid         n=1793 mean=  -1.15pip PF=0.833 t=-2.83
+  FULL mid  08:54->09:55               n=1793 mean=  +1.13pip PF=1.198 t=+2.80
+  PRE exec 08:54ask->09:55bid          n= 856 mean=  -1.36pip PF=0.790 t=-2.55
+  PRE mid  08:54->09:55                n= 856 mean=  +0.90pip PF=1.170 t=+1.70
+  POST exec 08:54ask->09:55bid         n= 937 mean=  -0.95pip PF=0.868 t=-1.58
+  POST mid  08:54->09:55               n= 937 mean=  +1.34pip PF=1.221 t=+2.22
+
+===== GBP_JPY =====
+  FULL exec 08:54ask->09:55bid         n=1842 mean=  -2.62pip PF=0.705 t=-5.39
+  FULL mid  08:54->09:55               n=1842 mean=  +1.02pip PF=1.145 t=+2.11
+  PRE exec 08:54ask->09:55bid          n= 888 mean=  -3.01pip PF=0.658 t=-4.51
+  PRE mid  08:54->09:55                n= 888 mean=  +0.89pip PF=1.132 t=+1.33
+  POST exec 08:54ask->09:55bid         n= 954 mean=  -2.26pip PF=0.749 t=-3.21
+  POST mid  08:54->09:55               n= 954 mean=  +1.15pip PF=1.157 t=+1.64
+
+===== AUD_JPY =====
+  FULL exec 08:54ask->09:55bid         n=1853 mean=  -2.08pip PF=0.686 t=-5.83
+  FULL mid  08:54->09:55               n=1853 mean=  +0.01pip PF=1.001 t=+0.01
+  PRE exec 08:54ask->09:55bid          n= 894 mean=  -1.84pip PF=0.725 t=-3.44
+  PRE mid  08:54->09:55                n= 894 mean=  +0.31pip PF=1.055 t=+0.58
+  POST exec 08:54ask->09:55bid         n= 959 mean=  -2.31pip PF=0.650 t=-4.83
+  POST mid  08:54->09:55               n= 959 mean=  -0.28pip PF=0.950 t=-0.58
+
+===== CHF_JPY =====
+  FULL exec 08:54ask->09:55bid         n=1847 mean=  -2.08pip PF=0.682 t=-5.94
+  FULL mid  08:54->09:55               n=1847 mean=  +1.55pip PF=1.334 t=+4.44
+  PRE exec 08:54ask->09:55bid          n= 892 mean=  -3.08pip PF=0.518 t=-7.13
+  PRE mid  08:54->09:55                n= 892 mean=  +0.87pip PF=1.206 t=+2.03
+  POST exec 08:54ask->09:55bid         n= 955 mean=  -1.14pip PF=0.828 t=-2.11
+  POST mid  08:54->09:55               n= 955 mean=  +2.18pip PF=1.435 t=+4.03
