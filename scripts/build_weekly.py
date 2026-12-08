@@ -46,15 +46,17 @@ MODEL_NAMES = {
 
 def reporter_name(model: str) -> str:
     # ファイル名のモデル表記ゆれを canonical な記者名に寄せる
-    # （例: codex_2 / codex_gpt-6-luna → Codex記者、gpt-oss-120b-medium_2 → GPT記者）
+    # （例: codex_2 / codex_gpt-6-luna → Codex記者、gpt-oss-120b-medium_2 → GPT記者、
+    #  Gemini_4_Hydrogen_High_ → Gemini記者。大文字小文字は区別しない）
+    normalized = model.lower()
     for prefix, name in (("claude-sonnet", "Sonnet記者"),
                          ("gemini", "Gemini記者"),
                          ("gpt-oss", "GPT記者"),
                          ("codex", "Codex記者"),
                          ("muse", "Muse記者")):
-        if model.startswith(prefix):
+        if normalized.startswith(prefix):
             return name
-    return MODEL_NAMES.get(model, model)
+    return MODEL_NAMES.get(normalized, model)
 BIAS_JA = {"bullish": "強気", "bearish": "弱気", "neutral": "中立"}
 
 
