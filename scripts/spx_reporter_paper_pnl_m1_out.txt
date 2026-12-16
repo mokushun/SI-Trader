@@ -1,0 +1,19 @@
+m1 SPX500_USD max t: 2026-12-11 21:59:00 UTC
+
+== 入口A JST08:00 -> 出口 ET16:00 (bias版, bid/ask使用)
+価格が無く除外した対象日: ['2026-11-27', '2026-12-14', '2026-12-15', '2026-12-16']
+Muse     trades= 27 win=17/27 (63%) sum=  +7.24% compound=  +7.13% maxDD=-5.07% worst=-4.54% best=+3.46%
+Gemini   trades= 24 win=15/24 (62%) sum=  +3.04% compound=  +2.77% maxDD=-6.43% worst=-4.54% best=+3.46%
+Codex    trades= 14 win=9/14 (64%) sum=  +5.11% compound=  +5.06% maxDD=-3.34% worst=-3.34% best=+3.46%
+Sonnet   trades= 20 win=14/20 (70%) sum=  +7.98% compound=  +7.94% maxDD=-5.28% worst=-4.54% best=+3.46%
+GPT      trades= 25 win=13/25 (52%) sum=  -3.47% compound=  -3.73% maxDD=-11.12% worst=-4.54% best=+3.46%
+合議(平均p)  trades= 36 win=23/36 (64%) sum=  +5.42% compound=  +5.17%
+
+== 入口B ET09:30 -> 出口 ET16:00 (bias版, bid/ask使用)
+価格が無く除外した対象日: ['2026-11-27', '2026-12-14', '2026-12-15', '2026-12-16']
+Muse     trades= 27 win=19/27 (70%) sum=  +7.78% compound=  +7.83% maxDD=-4.34% worst=-4.24% best=+3.11%
+Gemini   trades= 24 win=15/24 (62%) sum=  +5.45% compound=  +5.36% maxDD=-4.97% worst=-4.24% best=+3.11%
+Codex    trades= 14 win=9/14 (64%) sum=  +6.98% compound=  +7.10% maxDD=-1.97% worst=-1.97% best=+3.11%
+Sonnet   trades= 20 win=13/20 (65%) sum=  +6.21% compound=  +6.16% maxDD=-4.57% worst=-4.24% best=+3.11%
+GPT      trades= 25 win=14/25 (56%) sum=  +0.16% compound=  -0.08% maxDD=-7.29% worst=-4.24% best=+3.11%
+合議(平均p)  trades= 36 win=24/36 (67%) sum=  +7.91% compound=  +7.96%
