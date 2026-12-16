@@ -1,0 +1,21 @@
+judgment items 169 scored target days 41 2026-10-19 .. 2026-12-15
+unscored targets ['2026-12-16']
+buy&hold over scored days: -10.00% (SPX 7659.4 -> 6893.5)
+
+== rule: bias
+Muse     trades= 31 win=18/31 (58%) sum=  +5.91% compound=  +5.61% maxDD=-6.48% avg/day=+0.191% worst=-4.73% best=+3.70%
+Gemini   trades= 25 win=15/25 (60%) sum=  +2.59% compound=  +2.24% maxDD=-6.58% avg/day=+0.104% worst=-4.73% best=+3.70%
+Codex    trades= 16 win=10/16 (62%) sum=  +2.57% compound=  +2.35% maxDD=-6.01% avg/day=+0.161% worst=-4.73% best=+3.70%
+Sonnet   trades= 21 win=15/21 (71%) sum=  +5.04% compound=  +4.75% maxDD=-6.01% avg/day=+0.240% worst=-4.73% best=+3.70%
+GPT      trades= 26 win=12/26 (46%) sum=  -6.93% compound=  -7.08% maxDD=-10.60% avg/day=-0.267% worst=-4.73% best=+3.70%
+合議(平均p)  trades= 39 win=23/39 (59%) sum=  +2.25% compound=  +1.80% maxDD=-7.31% avg/day=+0.058% worst=-4.73% best=+3.70%
+Muse worst: [('2026-11-23', '-4.73%', 'S'), ('2026-11-05', '-4.36%', 'L'), ('2026-11-27', '-1.60%', 'S')]
+Muse best: [('2026-11-19', '+2.02%', 'S'), ('2026-11-09', '+2.35%', 'L'), ('2026-11-20', '+3.70%', 'S')]
+
+== rule: p_up
+Muse     trades= 34 win=20/34 (59%) sum=  +4.52% compound=  +4.14% maxDD=-6.48% avg/day=+0.133% worst=-4.73% best=+3.70%
+Gemini   trades= 31 win=19/31 (61%) sum=  +2.75% compound=  +2.35% maxDD=-6.51% avg/day=+0.089% worst=-4.73% best=+3.70%
+Codex    trades= 18 win=11/18 (61%) sum=  +4.11% compound=  +3.93% maxDD=-6.01% avg/day=+0.229% worst=-4.73% best=+3.70%
+Sonnet   trades= 31 win=21/31 (68%) sum=  +4.44% compound=  +4.09% maxDD=-6.51% avg/day=+0.143% worst=-4.73% best=+3.70%
+GPT      trades= 29 win=13/29 (45%) sum=  -8.39% compound=  -8.43% maxDD=-11.31% avg/day=-0.289% worst=-4.73% best=+3.70%
+合議(平均p)  trades= 39 win=23/39 (59%) sum=  +2.25% compound=  +1.80% maxDD=-7.31% avg/day=+0.058% worst=-4.73% best=+3.70%
